@@ -1,0 +1,39 @@
+{
+  "protocolId": "test-simple",
+  "version": "1.0.0",
+  "name": "Test Simple Protocol",
+  "description": "Simple 2-task protocol for testing",
+  "config": {
+    "maxRetries": 1,
+    "retryStrategy": "simple_retry",
+    "timeoutPerTaskSeconds": 30,
+    "parallelExecution": false,
+    "onFailure": "fail_process"
+  },
+  "inputs": {
+    "type": "object",
+    "properties": { "input": { "type": "string" } }
+  },
+  "nodes": [
+    {
+      "id": "step_a",
+      "type": "task",
+      "name": "Step A",
+      "dependsOn": [],
+      "agent": "general_assistant",
+      "promptTemplate": "Process: {{input}}",
+      "inputMapping": { "input": "$.inputs.input" },
+      "outputSchema": { "type": "object", "properties": { "result": { "type": "string" } }, "required": ["result"] }
+    },
+    {
+      "id": "step_b",
+      "type": "task",
+      "name": "Step B",
+      "dependsOn": ["step_a"],
+      "agent": "general_assistant",
+      "promptTemplate": "Enhance: {{result}}",
+      "inputMapping": { "result": "$.nodes.step_a.output.result" },
+      "outputSchema": { "type": "object", "properties": { "enhanced": { "type": "string" } }, "required": ["enhanced"] }
+    }
+  ]
+}

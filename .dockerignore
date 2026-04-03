@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+*.env.local
+.git/
+.gitignore
+coverage/
+tmp/
+*.log
+docs/
+tests/
+k8s/
+scripts/
+protocols/
+.dockerignore
+README.md

@@ -1,0 +1,57 @@
+replicaCount: 1
+
+image:
+  repository: mindbase-enterprise
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 3000
+
+ingress:
+  enabled: false
+  className: nginx
+  host: mindbase.example.com
+  tlsSecret: mindbase-tls
+
+resources:
+  requests:
+    cpu: 250m
+    memory: 512Mi
+  limits:
+    cpu: 1000m
+    memory: 2Gi
+
+env:
+  LOG_LEVEL: info
+  NODE_ENV: production
+  API_PORT: "3000"
+  MAX_PARALLEL_TASKS: "3"
+  OBSERVER_INTERVAL_MINUTES: "5"
+  SLA_WARNING_THRESHOLD_PERCENT: "80"
+
+secrets:
+  # Set these via --set or values override files
+  DATABASE_URL: ""
+  LLM_PROVIDER: anthropic
+  LLM_API_KEY: ""
+  LLM_MODEL: claude-opus-4-6
+  EMBEDDING_PROVIDER: openai
+  EMBEDDING_MODEL: text-embedding-3-small
+  EMBEDDING_DIMENSIONS: "1536"
+  OPENAI_API_KEY: ""
+  MESSAGING_PLATFORM: telegram
+  TELEGRAM_GATEWAY_TOKEN: ""
+  TELEGRAM_WEBHOOK_URL: ""
+  API_KEY: ""
+
+postgresql:
+  external: true  # Use Azure Database for PostgreSQL
+  deploy: false   # Don't deploy local PG by default
+
+persistence:
+  enabled: true
+  storageClass: ""
+  size: 10Gi
+  accessMode: ReadWriteOnce

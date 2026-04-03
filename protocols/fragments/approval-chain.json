@@ -1,0 +1,33 @@
+{
+  "description": "Reusable human approval + validation checkpoint fragment",
+  "inputs": ["approverChannel", "approvalMessage"],
+  "nodes": [
+    {
+      "id": "request_approval",
+      "type": "hitl",
+      "name": "Request Approval",
+      "dependsOn": [],
+      "hitlConfig": {
+        "type": "approval",
+        "channels": ["{{approverChannel}}"],
+        "message": "{{approvalMessage}}",
+        "roleRequired": "admin",
+        "onTimeout": "escalate",
+        "timeoutHours": 24
+      }
+    },
+    {
+      "id": "validate_approval",
+      "type": "checkpoint",
+      "name": "Validate Approval Decision",
+      "dependsOn": ["request_approval"],
+      "checkpoint": {
+        "id": "chk_approval",
+        "name": "Approval Validation",
+        "type": "approval",
+        "policy": "strict",
+        "criteria": {}
+      }
+    }
+  ]
+}

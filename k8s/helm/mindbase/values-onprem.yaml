@@ -1,0 +1,24 @@
+image:
+  repository: localhost:5000/mindbase-enterprise
+  pullPolicy: Always
+
+postgresql:
+  external: false
+  deploy: true
+
+env:
+  LLM_PROVIDER: openai_compatible
+  LLM_ENDPOINT: http://vllm-service:8000/v1
+  LLM_MODEL: ""
+  EMBEDDING_PROVIDER: ollama
+  EMBEDDING_MODEL: nomic-embed-text
+  EMBEDDING_DIMENSIONS: "768"
+  OLLAMA_URL: http://ollama-service:11434
+
+gpu:
+  enabled: true
+  nodeSelector:
+    nvidia.com/gpu: "true"
+  resources:
+    limits:
+      nvidia.com/gpu: "1"

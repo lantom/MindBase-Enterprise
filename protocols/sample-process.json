@@ -1,0 +1,92 @@
+{
+  "protocolId": "sample-document-review",
+  "version": "1.0.0",
+  "name": "Document Review Process",
+  "description": "Reviews a document, creates a summary, then validates the summary quality",
+  "triggerDescription": "When you need to review and summarize a document",
+  "config": {
+    "maxRetries": 3,
+    "retryStrategy": "feedback_loop",
+    "timeoutPerTaskSeconds": 300,
+    "parallelExecution": false,
+    "onFailure": "block_branch"
+  },
+  "inputs": {
+    "type": "object",
+    "properties": {
+      "documentText": { "type": "string", "description": "The document text to review" },
+      "reviewCriteria": { "type": "string", "description": "What to focus on in the review" }
+    },
+    "required": ["documentText"]
+  },
+  "nodes": [
+    {
+      "id": "extract_key_points",
+      "type": "task",
+      "name": "Extract Key Points",
+      "dependsOn": [],
+      "agent": "general_assistant",
+      "promptTemplate": "Extract the 5 most important key points from the provided document. Focus on: {{reviewCriteria}}",
+      "inputMapping": {
+        "documentText": "$.inputs.documentText",
+        "reviewCriteria": "$.inputs.reviewCriteria"
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "keyPoints": { "type": "array", "items": { "type": "string" } },
+          "documentType": { "type": "string" }
+        },
+        "required": ["keyPoints"]
+      }
+    },
+    {
+      "id": "create_summary",
+      "type": "task",
+      "name": "Create Summary",
+      "dependsOn": ["extract_key_points"],
+      "agent": "general_assistant",
+      "promptTemplate": "Create a concise executive summary based on these key points.",
+      "inputMapping": {
+        "keyPoints": "$.nodes.extract_key_points.output.keyPoints"
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "summary": { "type": "string" },
+          "wordCount": { "type": "number" }
+        },
+        "required": ["summary"]
+      }
+    },
+    {
+      "id": "quality_check",
+      "type": "task",
+      "name": "Quality Check",
+      "dependsOn": ["create_summary"],
+      "agent": "general_assistant",
+      "promptTemplate": "Rate the quality of this summary on a scale of 1-10 and identify any missing critical information.",
+      "inputMapping": {
+        "summary": "$.nodes.create_summary.output.summary",
+        "originalKeyPoints": "$.nodes.extract_key_points.output.keyPoints"
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "qualityScore": { "type": "number" },
+          "feedback": { "type": "string" },
+          "approved": { "type": "boolean" }
+        },
+        "required": ["qualityScore", "approved"]
+      }
+    }
+  ],
+  "outputAssembly": {
+    "finalTask": "quality_check",
+    "outputMapping": {
+      "summary": "$.nodes.create_summary.output.summary",
+      "qualityScore": "$.nodes.quality_check.output.qualityScore",
+      "approved": "$.nodes.quality_check.output.approved"
+    }
+  }
+}

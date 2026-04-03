@@ -1,0 +1,60 @@
+{
+  "protocolId": "test-parallel",
+  "version": "1.0.0",
+  "name": "Test Parallel Protocol",
+  "description": "3 independent tasks that should execute concurrently",
+  "config": {
+    "maxRetries": 1,
+    "retryStrategy": "simple_retry",
+    "timeoutPerTaskSeconds": 30,
+    "parallelExecution": true,
+    "onFailure": "fail_process"
+  },
+  "inputs": { "type": "object", "properties": {} },
+  "nodes": [
+    {
+      "id": "task_a",
+      "type": "task",
+      "name": "Task A",
+      "dependsOn": [],
+      "agent": "general_assistant",
+      "promptTemplate": "Task A: compute something",
+      "inputMapping": {},
+      "outputSchema": { "type": "object", "properties": { "a": { "type": "number" } } }
+    },
+    {
+      "id": "task_b",
+      "type": "task",
+      "name": "Task B",
+      "dependsOn": [],
+      "agent": "general_assistant",
+      "promptTemplate": "Task B: compute something else",
+      "inputMapping": {},
+      "outputSchema": { "type": "object", "properties": { "b": { "type": "number" } } }
+    },
+    {
+      "id": "task_c",
+      "type": "task",
+      "name": "Task C",
+      "dependsOn": [],
+      "agent": "general_assistant",
+      "promptTemplate": "Task C: compute another thing",
+      "inputMapping": {},
+      "outputSchema": { "type": "object", "properties": { "c": { "type": "number" } } }
+    },
+    {
+      "id": "aggregate",
+      "type": "task",
+      "name": "Aggregate",
+      "dependsOn": ["task_a", "task_b", "task_c"],
+      "agent": "general_assistant",
+      "promptTemplate": "Aggregate the results.",
+      "inputMapping": {
+        "a": "$.nodes.task_a.output.a",
+        "b": "$.nodes.task_b.output.b",
+        "c": "$.nodes.task_c.output.c"
+      },
+      "outputSchema": { "type": "object", "properties": { "total": { "type": "number" } } }
+    }
+  ]
+}

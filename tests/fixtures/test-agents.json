@@ -1,0 +1,14 @@
+[
+  {
+    "agentId": "test_agent",
+    "version": "1.0.0",
+    "name": "Test Agent",
+    "executionMode": "single_shot",
+    "systemPrompt": "You are a test agent. Always respond with valid JSON.",
+    "skills": [],
+    "tools": [],
+    "maxTokens": 1024,
+    "temperature": 0.1,
+    "status": "active"
+  }
+]

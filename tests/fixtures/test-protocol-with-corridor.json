@@ -1,0 +1,46 @@
+{
+  "protocolId": "test-with-corridor",
+  "version": "1.0.0",
+  "name": "Test Protocol With Corridor",
+  "description": "Protocol with checkpoint for corridor enforcement testing",
+  "config": {
+    "maxRetries": 2,
+    "retryStrategy": "feedback_loop",
+    "timeoutPerTaskSeconds": 30,
+    "parallelExecution": false,
+    "onFailure": "block_branch"
+  },
+  "inputs": {
+    "type": "object",
+    "properties": { "input": { "type": "string" } }
+  },
+  "nodes": [
+    {
+      "id": "process_task",
+      "type": "task",
+      "name": "Process Task",
+      "dependsOn": [],
+      "agent": "general_assistant",
+      "promptTemplate": "Process: {{input}}",
+      "inputMapping": { "input": "$.inputs.input" },
+      "outputSchema": { "type": "object", "properties": { "result": { "type": "string" }, "score": { "type": "number" } }, "required": ["result", "score"] }
+    },
+    {
+      "id": "quality_gate",
+      "type": "checkpoint",
+      "name": "Quality Gate",
+      "dependsOn": ["process_task"],
+      "checkpoint": {
+        "id": "chk_quality",
+        "name": "Quality Gate",
+        "type": "quality_gate",
+        "policy": "strict",
+        "criteria": {
+          "rules": [
+            { "expression": "output.score >= 7", "errorMessage": "Score must be at least 7", "severity": "error" }
+          ]
+        }
+      }
+    }
+  ]
+}

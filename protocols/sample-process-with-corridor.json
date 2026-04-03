@@ -1,0 +1,78 @@
+{
+  "protocolId": "sample-review-with-corridor",
+  "version": "1.0.0",
+  "name": "Document Review with Quality Gates",
+  "description": "Document review with corridor enforcement at each stage",
+  "triggerDescription": "When you need a compliance-audited document review",
+  "config": {
+    "maxRetries": 3,
+    "retryStrategy": "feedback_loop",
+    "timeoutPerTaskSeconds": 300,
+    "parallelExecution": false,
+    "onFailure": "block_branch"
+  },
+  "inputs": {
+    "type": "object",
+    "properties": {
+      "documentText": { "type": "string" }
+    },
+    "required": ["documentText"]
+  },
+  "nodes": [
+    {
+      "id": "extract_key_points",
+      "type": "task",
+      "name": "Extract Key Points",
+      "dependsOn": [],
+      "agent": "general_assistant",
+      "promptTemplate": "Extract the key points from this document.",
+      "inputMapping": { "documentText": "$.inputs.documentText" },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "keyPoints": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["keyPoints"]
+      }
+    },
+    {
+      "id": "checkpoint_extraction",
+      "type": "checkpoint",
+      "name": "Validate Extraction",
+      "dependsOn": ["extract_key_points"],
+      "checkpoint": {
+        "id": "chk_extraction",
+        "name": "Key Points Quality Gate",
+        "type": "quality_gate",
+        "policy": "retry",
+        "maxRetries": 2,
+        "retryFeedbackTemplate": "The extraction failed validation: {{diagnostics}}. Please extract at least 3 key points.",
+        "criteria": {
+          "rules": [
+            {
+              "expression": "count(output.keyPoints) >= 3",
+              "errorMessage": "Must extract at least 3 key points",
+              "severity": "error"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "create_summary",
+      "type": "task",
+      "name": "Create Summary",
+      "dependsOn": ["checkpoint_extraction"],
+      "agent": "general_assistant",
+      "promptTemplate": "Create a concise summary from these key points.",
+      "inputMapping": { "keyPoints": "$.nodes.extract_key_points.output.keyPoints" },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "summary": { "type": "string" }
+        },
+        "required": ["summary"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+apiVersion: v2
+name: mindbase
+description: MindBase Enterprise v5 — AI Operating Platform
+type: application
+version: 5.0.0
+appVersion: "5.0.0"
+keywords:
+  - ai
+  - enterprise
+  - rag
+  - multi-agent
+maintainers:
+  - name: MindBase s.r.o.
