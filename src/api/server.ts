@@ -5,6 +5,7 @@ import type { ProtocolEngine } from '../protocol/engine.js'
 import type { ProtocolAuthoringService } from '../protocol/authoring.js'
 import type { ProcessAnalyzer } from '../observer/analyzer.js'
 import type { AgentLifecycleManager } from '../observer/agent-lifecycle.js'
+import type { RagContextBuilder } from '../rag/context-builder.js'
 import { createAuthMiddleware } from './middleware/auth.js'
 import { createEntraAuthMiddleware } from './middleware/entra-auth.js'
 import { healthRoutes } from './routes/health.js'
@@ -14,6 +15,7 @@ import { createProtocolRoutes } from './routes/protocols.js'
 import { createDocumentRoutes } from './routes/documents.js'
 import { createAgentRoutes } from './routes/agents.js'
 import { createObserverRoutes } from './routes/observer.js'
+import { createChatRoutes } from './routes/chat.js'
 import { logger } from '../logger.js'
 
 export interface ApiServerDeps {
@@ -25,6 +27,7 @@ export interface ApiServerDeps {
   analyzer: ProcessAnalyzer
   lifecycle: AgentLifecycleManager
   embedder: EmbeddingProvider
+  ragContextBuilder: RagContextBuilder
 }
 
 export async function createApiServer(deps: ApiServerDeps) {
@@ -52,6 +55,7 @@ export async function createApiServer(deps: ApiServerDeps) {
   await app.register(createDocumentRoutes(deps.db, deps.embedder), { prefix: '/api/v1' })
   await app.register(createAgentRoutes(deps.db), { prefix: '/api/v1' })
   await app.register(createObserverRoutes(deps.db, deps.analyzer, deps.lifecycle), { prefix: '/api/v1' })
+  await app.register(createChatRoutes({ config: deps.config, db: deps.db, ragContextBuilder: deps.ragContextBuilder }), { prefix: '/api/v1' })
 
   return app
 }
