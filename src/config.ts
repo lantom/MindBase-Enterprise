@@ -112,7 +112,7 @@ export function loadConfig(): AppConfig {
     entraTenantId: optionalEnv('ENTRA_TENANT_ID'),
     entraClientId: optionalEnv('ENTRA_CLIENT_ID'),
     entraClientSecret: optionalEnv('ENTRA_CLIENT_SECRET'),
-    entraAuthEnabled: process.env['ENTRA_AUTH_ENABLED'] === 'true',
+    entraAuthEnabled: optionalBool('ENTRA_AUTH_ENABLED', false),
 
     msGraphTenantId: optionalEnv('MS_GRAPH_TENANT_ID'),
     msGraphClientId: optionalEnv('MS_GRAPH_CLIENT_ID'),
