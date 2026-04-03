@@ -71,6 +71,10 @@ export function createChatRoutes(deps: ChatRouteDeps) {
         }
         messages.push({ role: 'user', content: body.message })
 
+        // Abort stream on client disconnect
+        const abortController = new AbortController()
+        req.raw.on('close', () => { abortController.abort() })
+
         // Stream from Anthropic
         let inputTokens = 0
         let outputTokens = 0
@@ -83,14 +87,16 @@ export function createChatRoutes(deps: ChatRouteDeps) {
         })
 
         stream.on('text', (text) => {
+          if (abortController.signal.aborted) return
           send({ type: 'token', content: text })
         })
 
-        const finalMessage = await stream.finalMessage()
-        inputTokens = finalMessage.usage.input_tokens
-        outputTokens = finalMessage.usage.output_tokens
-
-        send({ type: 'done', input_tokens: inputTokens, output_tokens: outputTokens, conversation_id: conversationId })
+        if (!abortController.signal.aborted) {
+          const finalMessage = await stream.finalMessage()
+          inputTokens = finalMessage.usage.input_tokens
+          outputTokens = finalMessage.usage.output_tokens
+          send({ type: 'done', input_tokens: inputTokens, output_tokens: outputTokens, conversation_id: conversationId })
+        }
 
       } catch (err) {
         logger.error({ err }, 'chat_stream_error')
