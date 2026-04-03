@@ -1,4 +1,4 @@
-import { useState, useCallback, useRef } from 'react'
+import { useState, useCallback, useRef, useEffect } from 'react'
 import { startChat, respondToHitl, uploadDocument } from '../api/client.ts'
 import { consumeSseStream } from '../api/stream.ts'
 import type { ChatMessage, ChatProfile, Source, WorkflowStep, HitlTicket, TokenUsage } from '../types.ts'
@@ -34,9 +34,16 @@ export function useChat(profile: ChatProfile = 'general'): UseChatReturn {
   const [tokenUsage, setTokenUsage] = useState<TokenUsage>({ inputTokens: 0, outputTokens: 0 })
   const [conversationId] = useState(generateId)
   const abortRef = useRef<AbortController | null>(null)
+  const isStreamingRef = useRef(false)
+
+  useEffect(() => {
+    return () => {
+      abortRef.current?.abort()
+    }
+  }, [])
 
   const sendMessage = useCallback(async (text: string): Promise<void> => {
-    if (isStreaming) return
+    if (isStreamingRef.current) return
 
     const userMsg: ChatMessage = {
       id: generateId(),
@@ -49,6 +56,7 @@ export function useChat(profile: ChatProfile = 'general'): UseChatReturn {
     setSources([])
     setStreamingContent('')
     setIsStreaming(true)
+    isStreamingRef.current = true
 
     abortRef.current = new AbortController()
 
@@ -100,43 +108,58 @@ export function useChat(profile: ChatProfile = 'general'): UseChatReturn {
       setStreamingContent(accumulated)
     }
 
-    // Finalise streaming message
-    if (accumulated) {
-      const assistantMsg: ChatMessage = {
-        id: generateId(),
-        role: 'assistant',
-        content: accumulated,
-        timestamp: Date.now(),
-        sources: msgSources,
+    // Only update state if not aborted (component still mounted)
+    if (!abortRef.current?.signal.aborted) {
+      if (accumulated) {
+        const assistantMsg: ChatMessage = {
+          id: generateId(),
+          role: 'assistant',
+          content: accumulated,
+          timestamp: Date.now(),
+          sources: msgSources,
+        }
+        setMessages(prev => [...prev, assistantMsg])
       }
-      setMessages(prev => [...prev, assistantMsg])
+      setStreamingContent('')
+      setIsStreaming(false)
+      isStreamingRef.current = false
+    } else {
+      isStreamingRef.current = false
     }
-
-    setStreamingContent('')
-    setIsStreaming(false)
-  }, [isStreaming, messages, profile, conversationId])
+  }, [messages, profile, conversationId])
 
   const clearChat = useCallback(() => {
     abortRef.current?.abort()
     setMessages([])
     setStreamingContent('')
     setIsStreaming(false)
+    isStreamingRef.current = false
     setSources([])
     setWorkflowSteps([])
     setWorkflowCurrent(-1)
     setPendingHitl(null)
+    setTokenUsage({ inputTokens: 0, outputTokens: 0 })
   }, [])
 
   const handleHitl = useCallback(async (ticketId: string, decision: 'approve' | 'reject' | 'modify'): Promise<void> => {
-    await respondToHitl(ticketId, decision)
-    setPendingHitl(null)
-    const labels = { approve: 'Schvaleno', reject: 'Zamitnuto', modify: 'Odeslano k uprave' }
-    setMessages(prev => [...prev, {
-      id: generateId(),
-      role: 'assistant',
-      content: labels[decision],
-      timestamp: Date.now(),
-    }])
+    try {
+      await respondToHitl(ticketId, decision)
+      setPendingHitl(null)
+      const labels = { approve: 'Schvaleno', reject: 'Zamitnuto', modify: 'Odeslano k uprave' }
+      setMessages(prev => [...prev, {
+        id: generateId(),
+        role: 'assistant',
+        content: labels[decision],
+        timestamp: Date.now(),
+      }])
+    } catch {
+      setMessages(prev => [...prev, {
+        id: generateId(),
+        role: 'assistant',
+        content: 'Chyba při odesílání rozhodnutí HITL',
+        timestamp: Date.now(),
+      }])
+    }
   }, [])
 
   const handleUpload = useCallback(async (file: File): Promise<void> => {
