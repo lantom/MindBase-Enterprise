@@ -16,6 +16,7 @@ import { createDocumentRoutes } from './routes/documents.js'
 import { createAgentRoutes } from './routes/agents.js'
 import { createObserverRoutes } from './routes/observer.js'
 import { createChatRoutes } from './routes/chat.js'
+import { registerStaticRoutes } from './routes/static.js'
 import { logger } from '../logger.js'
 
 export interface ApiServerDeps {
@@ -56,6 +57,8 @@ export async function createApiServer(deps: ApiServerDeps) {
   await app.register(createAgentRoutes(deps.db), { prefix: '/api/v1' })
   await app.register(createObserverRoutes(deps.db, deps.analyzer, deps.lifecycle), { prefix: '/api/v1' })
   await app.register(createChatRoutes({ config: deps.config, db: deps.db, ragContextBuilder: deps.ragContextBuilder }), { prefix: '/api/v1' })
+
+  await registerStaticRoutes(app)
 
   return app
 }
