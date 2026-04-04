@@ -57,3 +57,21 @@ async def update_process_status(id: str, status: str) -> None:
             "UPDATE processes SET status=%s WHERE id=%s",
             (status, id)
         )
+
+
+@dataclass
+class ProtocolRow:
+    id: str
+    name: str
+    version: str
+    graph: dict
+
+
+async def get_protocol(id: str) -> ProtocolRow | None:
+    async with get_conn() as conn:
+        cur = await conn.execute(
+            "SELECT id, name, version, graph FROM protocols WHERE id=%s",
+            (id,)
+        )
+        row = await cur.fetchone()
+        return ProtocolRow(*row) if row else None

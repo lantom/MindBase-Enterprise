@@ -1,8 +1,24 @@
 from fastapi import APIRouter, HTTPException, BackgroundTasks
 from pydantic import BaseModel
-from mindbase.db.queries.protocols import list_processes, get_process, create_process, update_process_status
+from mindbase.db.queries.protocols import list_processes, get_process, create_process, update_process_status, get_protocol
+from mindbase.protocol.engine import ProtocolEngine, TaskNode
 
 router = APIRouter()
+
+_engine = ProtocolEngine()
+
+
+def _parse_tasks(graph: dict) -> list[TaskNode]:
+    return [
+        TaskNode(
+            key=t["key"],
+            task_type=t.get("type", "agent"),
+            depends_on=t.get("depends_on", []),
+            agent_id=t.get("agent_id", None),
+            prompt=t.get("prompt", ""),
+        )
+        for t in graph.get("tasks", [])
+    ]
 
 
 class StartProcessBody(BaseModel):
@@ -21,6 +37,11 @@ async def get_processes(status: str | None = None):
 @router.post("/processes", status_code=201)
 async def start_process(body: StartProcessBody, background_tasks: BackgroundTasks):
     proc_id = await create_process(body.protocol_id, body.title, body.input)
+    protocol = await get_protocol(body.protocol_id)
+    if protocol and protocol.graph:
+        tasks = _parse_tasks(protocol.graph)
+        if tasks:
+            background_tasks.add_task(_engine.run_process, proc_id, tasks)
     return {"id": proc_id, "status": "pending"}
 
 

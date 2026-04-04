@@ -3,7 +3,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTypes
 from mindbase.gateway.base import BasePlatformAdapter, InboundMessage, OutboundMessage
 from mindbase.hermes.client import get_hermes
-from mindbase.db.queries.conversations import create_conversation, append_message
+from mindbase.db.queries.conversations import get_conversation_by_user, create_conversation_for_user, append_message
 from mindbase.config import get_settings
 
 
@@ -27,9 +27,11 @@ class TelegramAdapter(BasePlatformAdapter):
         text = update.message.text
 
         if user_id not in self._user_sessions:
-            cid = str(uuid.uuid4())
+            cid = await get_conversation_by_user(user_id)
+            if not cid:
+                cid = str(uuid.uuid4())
+                await create_conversation_for_user(cid, user_id, text[:40])
             self._user_sessions[user_id] = cid
-            await create_conversation(cid, text[:40])
 
         cid = self._user_sessions[user_id]
         hermes = get_hermes()
