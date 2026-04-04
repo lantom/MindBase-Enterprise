@@ -1,0 +1,103 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+    - main [ref=e37]:
+      - generic [ref=e38]:
+        - generic [ref=e39]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e40] [cursor=pointer]
+      - generic [ref=e41]:
+        - generic [ref=e75]:
+          - generic [ref=e76]: Jaké jsou hlavní funkce MindBase Enterprise?
+          - generic [ref=e77]: 03:32
+        - generic [ref=e79]: "MindBase Enterprise slouží jako asistivní platforma pro podniky, nabízející široké spektrum funkcí, které zefektivňují práci s daty a usnadňují rozhodovací procesy. Mezi hlavní funkce patří: 1. **Správa znalostní báze**: Umožňuje ukládání a přístup k firemním znalostem a informacím. 2. **Asistivní komunikace**: Poskytuje podporu pro interakci a komunikaci v reálném čase. 3. **Automatizace procesů**: Zjednodušuje a zefektivňuje opakující se úkoly a činnosti. 4.▋"
+      - generic [ref=e60]:
+        - generic [ref=e62]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [disabled] [ref=e63]
+          - button "↑" [disabled] [ref=e64]
+        - paragraph [ref=e65]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e67]:
+      - generic [ref=e68]:
+        - button "Zdroje (10)" [ref=e80] [cursor=pointer]
+        - button "Trace" [ref=e70] [cursor=pointer]
+        - button "Náklady" [ref=e71] [cursor=pointer]
+        - button "✕" [ref=e72] [cursor=pointer]
+      - generic [ref=e73]:
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - heading "[Zdroj 1] ProtokolInspekceSCenami24826.pdf" [level=5] [ref=e83]
+            - generic [ref=e84]: 51%
+          - paragraph [ref=e85]: vozidleHliníkové 2.sada pneuZnačkaRozměrDruh pneuVzorek(mm) Pneu LPHankook205/45 R17 WLetní4 Pneu PPHankook205/45 R17 WLetní4 Pneu PZHankook205/45 R17 WLetní4 Pneu LZHankook205/45 R17 WLetní4 Disky 2.
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - heading "[Zdroj 2] ProtokolInspekce24826.pdf" [level=5] [ref=e88]
+            - generic [ref=e89]: 50%
+          - paragraph [ref=e90]: "je uvedeno v příloze Výpočet nadměrného opotřebení. Ondřej FoukalIng. Josef Zámečník za Nájemceza CAR-BACK, spol. s r.o. -4/4- Číslo protokolu: 24826 - Standardní Klient svým podpisem stvrzuje souhla"
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - heading "[Zdroj 3] 21796843.pdf" [level=5] [ref=e93]
+            - generic [ref=e94]: 50%
+          - paragraph [ref=e95]: "Education Administration â— Recipient, Isaacson Scholarship for Graduate Work in Education and Rising Star Award â— Omicron Delta Kappa Leadership Organization B.S. : History B.S. in History - Recip"
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - heading "[Zdroj 4] ProtokolInspekce24826.pdf" [level=5] [ref=e98]
+            - generic [ref=e99]: 50%
+          - paragraph [ref=e100]: vozidleHliníkové 2.sada pneuZnačkaRozměrDruh pneuVzorek(mm) Pneu LPHankook205/45 R17 WLetní4 Pneu PPHankook205/45 R17 WLetní4 Pneu PZHankook205/45 R17 WLetní4 Pneu LZHankook205/45 R17 WLetní4 Disky 2.
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - heading "[Zdroj 5] 99124477.pdf" [level=5] [ref=e103]
+            - generic [ref=e104]: 50%
+          - paragraph [ref=e105]: current functionality of HUB, HSBC has decided to include additional functionality in the OHCB to meet One HSBC solution. Currently 53 countries uses HUB as their primary banking system. OHCB architec
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - heading "[Zdroj 6] ProtokolInspekce24826.pdf" [level=5] [ref=e108]
+            - generic [ref=e109]: 50%
+          - paragraph [ref=e110]: "Foto motoru Levý přední - Příloha 3/19 - Číslo protokolu: 24826 - Standardní ZÁKLADNÍ FOTODOKUMENTACE VOZIDLA Přední část vozu Pravý přední - Příloha 4/19 - Číslo protokolu: 24826 - Standardní ZÁKLAD"
+        - generic [ref=e111]:
+          - generic [ref=e112]:
+            - heading "[Zdroj 7] ProtokolInspekceSCenami24826.pdf" [level=5] [ref=e113]
+            - generic [ref=e114]: 50%
+          - paragraph [ref=e115]: "Foto motoru Levý přední - Příloha 3/19 - Číslo protokolu: 24826 - Standardní ZÁKLADNÍ FOTODOKUMENTACE VOZIDLA Přední část vozu Pravý přední - Příloha 4/19 - Číslo protokolu: 24826 - Standardní ZÁKLAD"
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - heading "[Zdroj 8] 99124477.pdf" [level=5] [ref=e118]
+            - generic [ref=e119]: 49%
+          - paragraph [ref=e120]: "It's a WEB based solution, which supports different formats (BRIO, HTML, and L123). PROJECT: LDS (LEGACY DATA SYSTEMS) Developer Oct 2007 - Mar 2009 Client : IBM, Germany Platform : Z/OS. Tools : Spuf"
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - heading "[Zdroj 9] ProtokolInspekce24826.pdf" [level=5] [ref=e123]
+            - generic [ref=e124]: 48%
+          - paragraph [ref=e125]: "-2/4- Číslo protokolu: 24826 - Standardní VÝBAVA Přítomná výbava vozidla: palubní počítač | 8x airbag | deaktivace airbagu spolujezdce. | nastavitelný volant | multifunkční volant | vyhřívaný volant |"
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - heading "[Zdroj 10] ProtokolInspekceSCenami24826.pdf" [level=5] [ref=e128]
+            - generic [ref=e129]: 48%
+          - paragraph [ref=e130]: "-2/4- Číslo protokolu: 24826 - Standardní VÝBAVA Přítomná výbava vozidla: palubní počítač | 8x airbag | deaktivace airbagu spolujezdce. | nastavitelný volant | multifunkční volant | vyhřívaný volant |"

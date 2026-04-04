@@ -1,0 +1,60 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MB
+      - generic [ref=e7]:
+        - generic [ref=e8]: MindBase Enterprise
+        - generic [ref=e9]: v5 · On-prem
+    - generic [ref=e10]:
+      - generic [ref=e11]: Konverzace
+      - button "+ Nová konverzace" [ref=e12] [cursor=pointer]:
+        - generic [ref=e13]: +
+        - generic [ref=e14]: Nová konverzace
+      - generic [ref=e15]: Navigace
+      - link "📊 Observer" [ref=e16] [cursor=pointer]:
+        - /url: "#observer"
+        - generic [ref=e17]: 📊
+        - generic [ref=e18]: Observer
+      - link "⚙️ Protokoly" [ref=e19] [cursor=pointer]:
+        - /url: "#protocols"
+        - generic [ref=e20]: ⚙️
+        - generic [ref=e21]: Protokoly
+      - link "📋 Procesy" [ref=e22] [cursor=pointer]:
+        - /url: "#processes"
+        - generic [ref=e23]: 📋
+        - generic [ref=e24]: Procesy
+    - generic [ref=e25]: MindBase s.r.o. · Claude Max
+  - main [ref=e27]:
+    - generic [ref=e28]:
+      - generic [ref=e29]: MindBase Enterprise
+      - button "💬 Obecný asistent ▾" [ref=e30] [cursor=pointer]
+    - generic [ref=e32]:
+      - generic [ref=e33]: MB
+      - heading "Dobrý den!" [level=2] [ref=e34]
+      - paragraph [ref=e35]: Jsem MindBase Enterprise AI asistent. Jak vám mohu pomoci?
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - generic [ref=e38]: 💬
+          - generic [ref=e39]: Obecný asistent
+          - generic [ref=e40]: Dotazy, analýza, generování textu
+        - generic [ref=e41]:
+          - generic [ref=e42]: 📄
+          - generic [ref=e43]: Analýza dokumentu
+          - generic [ref=e44]: RAG vyhledávání, citace, porovnání
+        - generic [ref=e45]:
+          - generic [ref=e46]: ⚙️
+          - generic [ref=e47]: Automatizace procesu
+          - generic [ref=e48]: Protokoly a workflow
+      - paragraph [ref=e49]: Vyberte profil nahoře, nebo rovnou napište dotaz.
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - textbox "Napište zprávu... (/help pro příkazy)" [ref=e52]
+        - button "↑" [disabled] [ref=e53]
+      - paragraph [ref=e54]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+  - complementary [ref=e56]:
+    - generic [ref=e57]:
+      - button "Zdroje" [ref=e58] [cursor=pointer]
+      - button "Trace" [ref=e59] [cursor=pointer]
+      - button "Náklady" [ref=e60] [cursor=pointer]
+      - button "✕" [ref=e61] [cursor=pointer]
+    - paragraph [ref=e63]: Žádné zdroje v této odpovědi

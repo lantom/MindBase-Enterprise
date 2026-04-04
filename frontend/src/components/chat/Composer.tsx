@@ -25,11 +25,13 @@ export default function Composer({ onSend, onUpload, disabled }: ComposerProps) 
     if (msg === '/upload') {
       fileInputRef.current?.click()
       setValue('')
+      setShowHint(false)
       return
     }
 
     onSend(msg)
     setValue('')
+    setShowHint(false)
     if (textareaRef.current) textareaRef.current.style.height = 'auto'
   }
 
@@ -37,6 +39,9 @@ export default function Composer({ onSend, onUpload, disabled }: ComposerProps) 
     if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault()
       handleSend()
+    }
+    if (e.key === 'Escape') {
+      setShowHint(false)
     }
   }
 
@@ -53,44 +58,49 @@ export default function Composer({ onSend, onUpload, disabled }: ComposerProps) 
     e.target.value = ''
   }
 
+  const filtered = SLASH_COMMANDS.filter(c => c.cmd.startsWith(value))
+
   return (
     <div className="composer">
-      <div className="composer-box">
-        <textarea
-          ref={textareaRef}
-          className="composer-input"
-          placeholder="Napište zprávu... (/help pro příkazy)"
-          value={value}
-          onChange={e => { setValue(e.target.value); setShowHint(e.target.value.startsWith('/')) }}
-          onKeyDown={handleKeyDown}
-          onInput={handleInput}
-          rows={1}
-          disabled={disabled}
-        />
-        <input
-          ref={fileInputRef}
-          type="file"
-          style={{ display: 'none' }}
-          accept=".txt,.pdf,.json,.csv,.docx"
-          onChange={handleFileChange}
-        />
-        <button className="composer-send" onClick={handleSend} disabled={disabled || !value.trim()}>
-          ↑
-        </button>
-      </div>
-      {showHint && (
-        <div style={{ marginTop: 6, display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-          {SLASH_COMMANDS.filter(c => c.cmd.startsWith(value)).map(c => (
-            <button
-              key={c.cmd}
-              onClick={() => { setValue(c.cmd); setShowHint(false); textareaRef.current?.focus() }}
-              style={{ fontSize: 12, padding: '3px 10px', borderRadius: 6, border: '1px solid var(--sf-border)', background: 'var(--sf-surface)', cursor: 'pointer', color: 'var(--sf-text-2)', fontFamily: 'var(--sf-font)' }}
-            >
-              {c.cmd} <span style={{ color: 'var(--sf-text-3)' }}>{c.desc}</span>
-            </button>
-          ))}
+      <div className="composer-inner" style={{ position: 'relative' }}>
+        {showHint && filtered.length > 0 && (
+          <div className="slash-overlay">
+            {filtered.map(c => (
+              <button
+                key={c.cmd}
+                className="slash-item"
+                onClick={() => { setValue(c.cmd); setShowHint(false); textareaRef.current?.focus() }}
+              >
+                <span className="slash-cmd">{c.cmd}</span>
+                <span className="slash-desc">{c.desc}</span>
+              </button>
+            ))}
+          </div>
+        )}
+        <div className="composer-box">
+          <textarea
+            ref={textareaRef}
+            className="composer-input"
+            placeholder="Napište zprávu... (/help pro příkazy)"
+            value={value}
+            onChange={e => { setValue(e.target.value); setShowHint(e.target.value.startsWith('/')) }}
+            onKeyDown={handleKeyDown}
+            onInput={handleInput}
+            rows={1}
+            disabled={disabled}
+          />
+          <input
+            ref={fileInputRef}
+            type="file"
+            style={{ display: 'none' }}
+            accept=".txt,.pdf,.json,.csv,.docx"
+            onChange={handleFileChange}
+          />
+          <button className="composer-send" onClick={handleSend} disabled={disabled || !value.trim()}>
+            ↑
+          </button>
         </div>
-      )}
+      </div>
       <p className="composer-hint">Enter odeslat · Shift+Enter nový řádek · /help nápověda</p>
     </div>
   )

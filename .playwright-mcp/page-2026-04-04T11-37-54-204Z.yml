@@ -1,0 +1,137 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+        - button "Vyhledej CV lidí, co umějí francouzsky před 17 min" [ref=e1013] [cursor=pointer]:
+          - generic [ref=e985]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e986]: před 17 min
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e41] [cursor=pointer]
+      - generic [ref=e42]:
+        - generic [ref=e1014]:
+          - generic [ref=e1015]: Vyhledej mi CV lidí, co umějí španělsky
+          - generic [ref=e1016]: 13:37
+        - generic [ref=e1017]:
+          - generic [ref=e1018]:
+            - paragraph [ref=e1019]: "Zde jsou informace o lidech, kteří umějí španělsky:"
+            - list [ref=e1020]:
+              - listitem [ref=e1021]:
+                - paragraph [ref=e1022]:
+                  - strong [ref=e1023]: Osoba z dokumentu 33286293
+                  - text: ": Tato osoba je zdatná ve španělštině a má také zkušenosti s veřejným vystupováním. Má diplom z Duke University v oboru Psychologie, Ekonomie, Trhy a management."
+              - listitem [ref=e1024]:
+                - paragraph [ref=e1025]:
+                  - strong [ref=e1026]: Osoba z dokumentu 15856762
+                  - text: ": Tato osoba umí plynně mluvit a psát španělsky. Získala vzdělání na Pepperdine University v oboru Private Capital Markets."
+            - paragraph [ref=e1027]: Pokud potřebujete další informace o těchto osobách, dejte mi vědět!
+            - generic [ref=e1028]:
+              - button "📄 33286293.pdf 100%" [ref=e1029] [cursor=pointer]:
+                - generic [ref=e1030]: 📄
+                - generic [ref=e1031]: 33286293.pdf
+                - generic [ref=e1032]: 100%
+              - button "📄 19911786.pdf 92%" [ref=e1033] [cursor=pointer]:
+                - generic [ref=e1034]: 📄
+                - generic [ref=e1035]: 19911786.pdf
+                - generic [ref=e1036]: 92%
+              - button "📄 15856762.pdf 85%" [ref=e1037] [cursor=pointer]:
+                - generic [ref=e1038]: 📄
+                - generic [ref=e1039]: 15856762.pdf
+                - generic [ref=e1040]: 85%
+              - button "📄 26987539.pdf 78%" [ref=e1041] [cursor=pointer]:
+                - generic [ref=e1042]: 📄
+                - generic [ref=e1043]: 26987539.pdf
+                - generic [ref=e1044]: 78%
+              - button "📄 29839396.pdf 51%" [ref=e1045] [cursor=pointer]:
+                - generic [ref=e1046]: 📄
+                - generic [ref=e1047]: 29839396.pdf
+                - generic [ref=e1048]: 51%
+              - button "📄 21796843.pdf 50%" [ref=e1049] [cursor=pointer]:
+                - generic [ref=e1050]: 📄
+                - generic [ref=e1051]: 21796843.pdf
+                - generic [ref=e1052]: 50%
+              - button "📄 29839396.pdf 50%" [ref=e1053] [cursor=pointer]:
+                - generic [ref=e1054]: 📄
+                - generic [ref=e1055]: 29839396.pdf
+                - generic [ref=e1056]: 50%
+              - button "📄 43375498.pdf 50%" [ref=e1057] [cursor=pointer]:
+                - generic [ref=e1058]: 📄
+                - generic [ref=e1059]: 43375498.pdf
+                - generic [ref=e1060]: 50%
+              - button "📄 33286293.pdf 50%" [ref=e1061] [cursor=pointer]:
+                - generic [ref=e1062]: 📄
+                - generic [ref=e1063]: 33286293.pdf
+                - generic [ref=e1064]: 50%
+              - button "📄 99124477.pdf 48%" [ref=e1065] [cursor=pointer]:
+                - generic [ref=e1066]: 📄
+                - generic [ref=e1067]: 99124477.pdf
+                - generic [ref=e1068]: 48%
+              - button "📄 33286293.pdf 48%" [ref=e1069] [cursor=pointer]:
+                - generic [ref=e1070]: 📄
+                - generic [ref=e1071]: 33286293.pdf
+                - generic [ref=e1072]: 48%
+              - button "📄 36905896.pdf 47%" [ref=e1073] [cursor=pointer]:
+                - generic [ref=e1074]: 📄
+                - generic [ref=e1075]: 36905896.pdf
+                - generic [ref=e1076]: 47%
+              - button "📄 15856762.pdf 47%" [ref=e1077] [cursor=pointer]:
+                - generic [ref=e1078]: 📄
+                - generic [ref=e1079]: 15856762.pdf
+                - generic [ref=e1080]: 47%
+              - button "📄 99124477.pdf 47%" [ref=e1081] [cursor=pointer]:
+                - generic [ref=e1082]: 📄
+                - generic [ref=e1083]: 99124477.pdf
+                - generic [ref=e1084]: 47%
+              - button "📄 15856762.pdf 47%" [ref=e1085] [cursor=pointer]:
+                - generic [ref=e1086]: 📄
+                - generic [ref=e1087]: 15856762.pdf
+                - generic [ref=e1088]: 47%
+          - generic [ref=e1089]: 13:37
+      - generic [ref=e61]:
+        - generic [ref=e63]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [ref=e64]
+          - button "↑" [disabled] [ref=e65]
+        - paragraph [ref=e66]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e68]:
+      - generic [ref=e69]:
+        - button "Zdroje (15)" [ref=e1090] [cursor=pointer]
+        - button "Trace" [ref=e71] [cursor=pointer]
+        - button "Náklady" [ref=e72] [cursor=pointer]
+        - button "✕" [ref=e73] [cursor=pointer]
+      - generic [ref=e1006]:
+        - generic [ref=e1007]:
+          - heading "21796843.pdf" [level=4] [ref=e1008]
+          - generic [ref=e1009]:
+            - generic [ref=e1010]: 57%
+            - generic [ref=e1011]: Chunk 6 · local-fs
+        - iframe [ref=e1012]:
+          

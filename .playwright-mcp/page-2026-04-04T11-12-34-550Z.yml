@@ -1,0 +1,298 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+        - generic [ref=e76]: Žádné konverzace
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e41] [cursor=pointer]
+      - generic [ref=e42]:
+        - generic [ref=e77]:
+          - generic [ref=e78]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e79]: 13:01
+        - generic [ref=e80]:
+          - paragraph [ref=e82]: Omlouvám se, ale nemohu procházet nebo vyhledávat osobní životopisy. Doporučuji využít platformy jako LinkedIn, kde můžete filtrovat kandidáty podle jazykových dovedností, včetně francouzštiny.
+          - generic [ref=e83]: 13:01
+        - generic [ref=e84]:
+          - generic [ref=e85]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e86]: 13:05
+        - generic [ref=e87]:
+          - generic [ref=e88]:
+            - paragraph [ref=e89]: Omlouvám se, ale nemohu vyhledávat konkrétní životopisy. Pokud hledáte profesionály s francouzskými jazykovými dovednostmi, doporučuji použít platformy jako LinkedIn nebo pracovní portály, kde můžete specifikovat jazykové dovednosti ve vyhledávacím filtru.
+            - generic [ref=e90]:
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.60" [ref=e91] [cursor=pointer]:
+                - generic [ref=e92]: 📄
+                - generic [ref=e93]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e94]: x0.60
+              - button "📄 ProtokolInspekce24826.pdf x0.58" [ref=e95] [cursor=pointer]:
+                - generic [ref=e96]: 📄
+                - generic [ref=e97]: ProtokolInspekce24826.pdf
+                - generic [ref=e98]: x0.58
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.58" [ref=e99] [cursor=pointer]:
+                - generic [ref=e100]: 📄
+                - generic [ref=e101]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e102]: x0.58
+              - button "📄 ProtokolInspekce24826.pdf x0.58" [ref=e103] [cursor=pointer]:
+                - generic [ref=e104]: 📄
+                - generic [ref=e105]: ProtokolInspekce24826.pdf
+                - generic [ref=e106]: x0.58
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.57" [ref=e107] [cursor=pointer]:
+                - generic [ref=e108]: 📄
+                - generic [ref=e109]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e110]: x0.57
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.57" [ref=e111] [cursor=pointer]:
+                - generic [ref=e112]: 📄
+                - generic [ref=e113]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e114]: x0.57
+              - button "📄 ProtokolInspekce24826.pdf x0.57" [ref=e115] [cursor=pointer]:
+                - generic [ref=e116]: 📄
+                - generic [ref=e117]: ProtokolInspekce24826.pdf
+                - generic [ref=e118]: x0.57
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.57" [ref=e119] [cursor=pointer]:
+                - generic [ref=e120]: 📄
+                - generic [ref=e121]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e122]: x0.57
+              - button "📄 ProtokolInspekce24826.pdf x0.57" [ref=e123] [cursor=pointer]:
+                - generic [ref=e124]: 📄
+                - generic [ref=e125]: ProtokolInspekce24826.pdf
+                - generic [ref=e126]: x0.57
+              - button "📄 ProtokolInspekce24826.pdf x0.57" [ref=e127] [cursor=pointer]:
+                - generic [ref=e128]: 📄
+                - generic [ref=e129]: ProtokolInspekce24826.pdf
+                - generic [ref=e130]: x0.57
+          - generic [ref=e131]: 13:05
+        - generic [ref=e183]:
+          - generic [ref=e184]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e185]: 13:07
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - paragraph [ref=e188]: Omlouvám se, ale nemohu vyhledávat konkrétní životopisy. Doporučuji využít profesionální sítě jako LinkedIn či pracovní portály, kde můžete zadat jazykové dovednosti jako kritérium vyhledávání.
+            - generic [ref=e189]:
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.60" [ref=e190] [cursor=pointer]:
+                - generic [ref=e191]: 📄
+                - generic [ref=e192]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e193]: x0.60
+              - button "📄 ProtokolInspekce24826.pdf x0.58" [ref=e194] [cursor=pointer]:
+                - generic [ref=e195]: 📄
+                - generic [ref=e196]: ProtokolInspekce24826.pdf
+                - generic [ref=e197]: x0.58
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.58" [ref=e198] [cursor=pointer]:
+                - generic [ref=e199]: 📄
+                - generic [ref=e200]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e201]: x0.58
+              - button "📄 ProtokolInspekce24826.pdf x0.58" [ref=e202] [cursor=pointer]:
+                - generic [ref=e203]: 📄
+                - generic [ref=e204]: ProtokolInspekce24826.pdf
+                - generic [ref=e205]: x0.58
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.57" [ref=e206] [cursor=pointer]:
+                - generic [ref=e207]: 📄
+                - generic [ref=e208]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e209]: x0.57
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.57" [ref=e210] [cursor=pointer]:
+                - generic [ref=e211]: 📄
+                - generic [ref=e212]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e213]: x0.57
+              - button "📄 ProtokolInspekce24826.pdf x0.57" [ref=e214] [cursor=pointer]:
+                - generic [ref=e215]: 📄
+                - generic [ref=e216]: ProtokolInspekce24826.pdf
+                - generic [ref=e217]: x0.57
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.57" [ref=e218] [cursor=pointer]:
+                - generic [ref=e219]: 📄
+                - generic [ref=e220]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e221]: x0.57
+              - button "📄 ProtokolInspekce24826.pdf x0.57" [ref=e222] [cursor=pointer]:
+                - generic [ref=e223]: 📄
+                - generic [ref=e224]: ProtokolInspekce24826.pdf
+                - generic [ref=e225]: x0.57
+              - button "📄 ProtokolInspekce24826.pdf x0.57" [ref=e226] [cursor=pointer]:
+                - generic [ref=e227]: 📄
+                - generic [ref=e228]: ProtokolInspekce24826.pdf
+                - generic [ref=e229]: x0.57
+          - generic [ref=e230]: 13:07
+        - generic [ref=e281]:
+          - generic [ref=e282]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e283]: 13:10
+        - generic [ref=e284]:
+          - generic [ref=e285]:
+            - paragraph [ref=e286]: Omlouvám se, ale nemám možnost prohledávat nebo získávat konkrétní životopisy. Doporučuji použít platformy jako LinkedIn, Jobs.cz nebo jiné pracovní portály, kde můžete vyhledávat a filtrovat kandidáty podle jazykových schopností, včetně francouzštiny.
+            - generic [ref=e287]:
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.02" [ref=e288] [cursor=pointer]:
+                - generic [ref=e289]: 📄
+                - generic [ref=e290]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e291]: x0.02
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.02" [ref=e292] [cursor=pointer]:
+                - generic [ref=e293]: 📄
+                - generic [ref=e294]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e295]: x0.02
+              - button "📄 ProtokolInspekce24826.pdf x0.02" [ref=e296] [cursor=pointer]:
+                - generic [ref=e297]: 📄
+                - generic [ref=e298]: ProtokolInspekce24826.pdf
+                - generic [ref=e299]: x0.02
+              - button "📄 ProtokolInspekce24826.pdf x0.02" [ref=e300] [cursor=pointer]:
+                - generic [ref=e301]: 📄
+                - generic [ref=e302]: ProtokolInspekce24826.pdf
+                - generic [ref=e303]: x0.02
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.02" [ref=e304] [cursor=pointer]:
+                - generic [ref=e305]: 📄
+                - generic [ref=e306]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e307]: x0.02
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.02" [ref=e308] [cursor=pointer]:
+                - generic [ref=e309]: 📄
+                - generic [ref=e310]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e311]: x0.02
+              - button "📄 ProtokolInspekce24826.pdf x0.01" [ref=e312] [cursor=pointer]:
+                - generic [ref=e313]: 📄
+                - generic [ref=e314]: ProtokolInspekce24826.pdf
+                - generic [ref=e315]: x0.01
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.01" [ref=e316] [cursor=pointer]:
+                - generic [ref=e317]: 📄
+                - generic [ref=e318]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e319]: x0.01
+              - button "📄 ProtokolInspekce24826.pdf x0.01" [ref=e320] [cursor=pointer]:
+                - generic [ref=e321]: 📄
+                - generic [ref=e322]: ProtokolInspekce24826.pdf
+                - generic [ref=e323]: x0.01
+              - button "📄 ProtokolInspekce24826.pdf x0.01" [ref=e324] [cursor=pointer]:
+                - generic [ref=e325]: 📄
+                - generic [ref=e326]: ProtokolInspekce24826.pdf
+                - generic [ref=e327]: x0.01
+          - generic [ref=e328]: 13:10
+        - generic [ref=e379]:
+          - generic [ref=e380]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e381]: 13:12
+        - generic [ref=e382]:
+          - generic [ref=e383]:
+            - paragraph [ref=e384]: Omlouvám se, ale v poskytnutém kontextu nejsou žádné informace o lidech, kteří umí francouzsky. Doporučuji hledat na profesionálních platformách nebo pracovních portálech, kde můžete filtrovat podle jazykových dovedností.
+            - generic [ref=e385]:
+              - button "📄 21796843.pdf x0.02" [ref=e386] [cursor=pointer]:
+                - generic [ref=e387]: 📄
+                - generic [ref=e388]: 21796843.pdf
+                - generic [ref=e389]: x0.02
+              - button "📄 10329506.pdf x0.02" [ref=e390] [cursor=pointer]:
+                - generic [ref=e391]: 📄
+                - generic [ref=e392]: 10329506.pdf
+                - generic [ref=e393]: x0.02
+              - button "📄 99124477.pdf x0.02" [ref=e394] [cursor=pointer]:
+                - generic [ref=e395]: 📄
+                - generic [ref=e396]: 99124477.pdf
+                - generic [ref=e397]: x0.02
+              - button "📄 10329506.pdf x0.02" [ref=e398] [cursor=pointer]:
+                - generic [ref=e399]: 📄
+                - generic [ref=e400]: 10329506.pdf
+                - generic [ref=e401]: x0.02
+              - button "📄 33286293.pdf x0.02" [ref=e402] [cursor=pointer]:
+                - generic [ref=e403]: 📄
+                - generic [ref=e404]: 33286293.pdf
+                - generic [ref=e405]: x0.02
+              - button "📄 10329506.pdf x0.02" [ref=e406] [cursor=pointer]:
+                - generic [ref=e407]: 📄
+                - generic [ref=e408]: 10329506.pdf
+                - generic [ref=e409]: x0.02
+              - button "📄 99124477.pdf x0.02" [ref=e410] [cursor=pointer]:
+                - generic [ref=e411]: 📄
+                - generic [ref=e412]: 99124477.pdf
+                - generic [ref=e413]: x0.02
+              - button "📄 10909673.pdf x0.02" [ref=e414] [cursor=pointer]:
+                - generic [ref=e415]: 📄
+                - generic [ref=e416]: 10909673.pdf
+                - generic [ref=e417]: x0.02
+              - button "📄 19911786.pdf x0.02" [ref=e418] [cursor=pointer]:
+                - generic [ref=e419]: 📄
+                - generic [ref=e420]: 19911786.pdf
+                - generic [ref=e421]: x0.02
+              - button "📄 10909673.pdf x0.02" [ref=e422] [cursor=pointer]:
+                - generic [ref=e423]: 📄
+                - generic [ref=e424]: 10909673.pdf
+                - generic [ref=e425]: x0.02
+          - generic [ref=e426]: 13:12
+      - generic [ref=e61]:
+        - generic [ref=e63]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [ref=e64]
+          - button "↑" [disabled] [ref=e65]
+        - paragraph [ref=e66]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e68]:
+      - generic [ref=e69]:
+        - button "Zdroje (10)" [ref=e132] [cursor=pointer]
+        - button "Trace" [ref=e71] [cursor=pointer]
+        - button "Náklady" [ref=e72] [cursor=pointer]
+        - button "✕" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - generic [ref=e427]:
+          - generic [ref=e428]:
+            - heading "[Zdroj 1] 21796843.pdf" [level=5] [ref=e429]
+            - generic [ref=e430]: 2%
+          - paragraph [ref=e431]: "Education Administration â— Recipient, Isaacson Scholarship for Graduate Work in Education and Rising Star Award â— Omicron Delta Kappa Leadership Organization B.S. : History B.S. in History - Recip"
+        - generic [ref=e432]:
+          - generic [ref=e433]:
+            - heading "[Zdroj 2] 10329506.pdf" [level=5] [ref=e434]
+            - generic [ref=e435]: 2%
+          - paragraph [ref=e436]: REGISTERED CLIENT SERVICE ASSOCIATE Summary To obtain a position where my years of experience in the client support environment and proven track record of maintaining and developing new businesses can
+        - generic [ref=e437]:
+          - generic [ref=e438]:
+            - heading "[Zdroj 3] 99124477.pdf" [level=5] [ref=e439]
+            - generic [ref=e440]: 2%
+          - paragraph [ref=e441]: "It's a WEB based solution, which supports different formats (BRIO, HTML, and L123). PROJECT: LDS (LEGACY DATA SYSTEMS) Developer Oct 2007 - Mar 2009 Client : IBM, Germany Platform : Z/OS. Tools : Spuf"
+        - generic [ref=e442]:
+          - generic [ref=e443]:
+            - heading "[Zdroj 4] 10329506.pdf" [level=5] [ref=e444]
+            - generic [ref=e445]: 2%
+          - paragraph [ref=e446]: and services to increase branch revenue. Conduct meetings with commercial bankers and introduce the banking products to the commercial clients to enhance the banking relationship. Accomplishments. Ran
+        - generic [ref=e447]:
+          - generic [ref=e448]:
+            - heading "[Zdroj 5] 33286293.pdf" [level=5] [ref=e449]
+            - generic [ref=e450]: 2%
+          - paragraph [ref=e451]: public speaking, Reading, SAT, proficient in Spanish, Strategic Additional Information LEADERSHIP AND EXTRACURRICULAR ACTIVITIES Sigma Nu Fraternity, Philanthropy Chair and Inaugural Honor Board Membe
+        - generic [ref=e452]:
+          - generic [ref=e453]:
+            - heading "[Zdroj 6] 10329506.pdf" [level=5] [ref=e454]
+            - generic [ref=e455]: 2%
+          - paragraph [ref=e456]: maintenance of different genres of hardware. Supply wiring figures outlines along with part breakdown sketches for illustrations. Scripting interactive on-line help and tutorial packages. Installation
+        - generic [ref=e457]:
+          - generic [ref=e458]:
+            - heading "[Zdroj 7] 99124477.pdf" [level=5] [ref=e459]
+            - generic [ref=e460]: 2%
+          - paragraph [ref=e461]: current functionality of HUB, HSBC has decided to include additional functionality in the OHCB to meet One HSBC solution. Currently 53 countries uses HUB as their primary banking system. OHCB architec
+        - generic [ref=e462]:
+          - generic [ref=e463]:
+            - heading "[Zdroj 8] 10909673.pdf" [level=5] [ref=e464]
+            - generic [ref=e465]: 2%
+          - paragraph [ref=e466]: VICE PRESIDENT Summary Seeking a Program/Project Management position to utilize and expand my talents, knowledge and experience. Experience Vice President 01/2011 to Current Company Name City , State
+        - generic [ref=e467]:
+          - generic [ref=e468]:
+            - heading "[Zdroj 9] 19911786.pdf" [level=5] [ref=e469]
+            - generic [ref=e470]: 2%
+          - paragraph [ref=e471]: Executive, Certified Trainer of Adult Leadership BIRMINGHAM AREA COUNCIL OF CAMPFIRE - Recruitment Coordinator BIG BROTHERS/BIG SISTERS OF Tift Area - Caseworker/PR Assistant. Education Bachelor of A
+        - generic [ref=e472]:
+          - generic [ref=e473]:
+            - heading "[Zdroj 10] 10909673.pdf" [level=5] [ref=e474]
+            - generic [ref=e475]: 2%
+          - paragraph [ref=e476]: and reporting. Re-engineered the derivative process for all regions in the US Local Commercial Bank. Updated the coding and programming for the Facility Data Input Template for CRMS. Managed data qual

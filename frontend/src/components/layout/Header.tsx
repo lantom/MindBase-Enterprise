@@ -4,6 +4,8 @@ import type { ChatProfile } from '../../types.ts'
 interface HeaderProps {
   profile: ChatProfile
   onProfileChange: (p: ChatProfile) => void
+  rightPanelOpen?: boolean
+  onOpenRightPanel?: () => void
 }
 
 const PROFILES: { id: ChatProfile; label: string; desc: string; icon: string }[] = [
@@ -12,13 +14,19 @@ const PROFILES: { id: ChatProfile; label: string; desc: string; icon: string }[]
   { id: 'processes', label: 'Automatizace procesu', desc: 'Protokoly a HITL workflow',       icon: '⚙️' },
 ]
 
-export default function Header({ profile, onProfileChange }: HeaderProps) {
+export default function Header({ profile, onProfileChange, rightPanelOpen, onOpenRightPanel }: HeaderProps) {
   const [open, setOpen] = useState(false)
   const current = PROFILES.find(p => p.id === profile) ?? PROFILES[0]!
 
   return (
     <header className="chat-header" style={{ position: 'relative' }}>
       <span className="chat-header-title">MindBase Enterprise</span>
+
+      {!rightPanelOpen && onOpenRightPanel && (
+        <button className="panel-open-btn" onClick={onOpenRightPanel} title="Otevřít panel">
+          ◀
+        </button>
+      )}
 
       <button className="profile-badge" onClick={() => setOpen(o => !o)}>
         {current.icon} {current.label} ▾

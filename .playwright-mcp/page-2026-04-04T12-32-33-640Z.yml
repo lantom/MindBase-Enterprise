@@ -1,0 +1,81 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+        - generic "Projektové řízení PMP" [ref=e35] [cursor=pointer]:
+          - generic [ref=e36]:
+            - generic [ref=e37]: Projektové řízení PMP
+            - generic [ref=e38]: před 47 min
+          - button "✕" [ref=e39]
+        - generic "najdi mi finančního controllera" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]:
+            - generic [ref=e42]: najdi mi finančního controllera
+            - generic [ref=e43]: před 52 min
+          - button "✕" [ref=e44]
+        - generic "Vyhledej mi CV lidí, co umějí španělsky" [ref=e45] [cursor=pointer]:
+          - generic [ref=e46]:
+            - generic [ref=e47]: Vyhledej mi CV lidí, co umějí španělsky
+            - generic [ref=e48]: před 54 min
+          - button "✕" [ref=e49]
+    - main [ref=e57]:
+      - generic [ref=e58]:
+        - generic [ref=e59]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e60] [cursor=pointer]
+      - generic [ref=e62]:
+        - generic [ref=e63]: MB
+        - heading "Dobrý den!" [level=2] [ref=e64]
+        - paragraph [ref=e65]: Jsem MindBase Enterprise AI asistent. Jak vám mohu pomoci?
+        - generic [ref=e66]:
+          - generic [ref=e67]:
+            - generic [ref=e68]: 💬
+            - generic [ref=e69]: Obecný asistent
+            - generic [ref=e70]: Dotazy, analýza, generování textu
+          - generic [ref=e71]:
+            - generic [ref=e72]: 📄
+            - generic [ref=e73]: Analýza dokumentu
+            - generic [ref=e74]: RAG vyhledávání, citace, porovnání
+          - generic [ref=e75]:
+            - generic [ref=e76]: ⚙️
+            - generic [ref=e77]: Automatizace procesu
+            - generic [ref=e78]: Protokoly a workflow
+        - paragraph [ref=e79]: Vyberte profil nahoře, nebo rovnou napište dotaz.
+      - generic [ref=e80]:
+        - generic [ref=e82]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [ref=e83]
+          - button "↑" [disabled] [ref=e84]
+        - paragraph [ref=e85]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e87]:
+      - generic [ref=e88]:
+        - button "Zdroje" [ref=e89] [cursor=pointer]
+        - button "Trace" [ref=e90] [cursor=pointer]
+        - button "Náklady" [ref=e91] [cursor=pointer]
+        - button "✕" [ref=e92] [cursor=pointer]
+      - paragraph [ref=e94]: Žádné zdroje v této odpovědi

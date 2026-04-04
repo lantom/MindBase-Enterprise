@@ -1,0 +1,534 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+        - generic [ref=e76]: Žádné konverzace
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e41] [cursor=pointer]
+      - generic [ref=e42]:
+        - generic [ref=e77]:
+          - generic [ref=e78]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e79]: 13:01
+        - generic [ref=e80]:
+          - paragraph [ref=e82]: Omlouvám se, ale nemohu procházet nebo vyhledávat osobní životopisy. Doporučuji využít platformy jako LinkedIn, kde můžete filtrovat kandidáty podle jazykových dovedností, včetně francouzštiny.
+          - generic [ref=e83]: 13:01
+        - generic [ref=e84]:
+          - generic [ref=e85]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e86]: 13:05
+        - generic [ref=e87]:
+          - generic [ref=e88]:
+            - paragraph [ref=e89]: Omlouvám se, ale nemohu vyhledávat konkrétní životopisy. Pokud hledáte profesionály s francouzskými jazykovými dovednostmi, doporučuji použít platformy jako LinkedIn nebo pracovní portály, kde můžete specifikovat jazykové dovednosti ve vyhledávacím filtru.
+            - generic [ref=e90]:
+              - button "📄 ProtokolInspekceSCenami24826.pdf 100%" [ref=e768] [cursor=pointer]:
+                - generic [ref=e92]: 📄
+                - generic [ref=e93]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e94]: 100%
+              - button "📄 ProtokolInspekce24826.pdf 96%" [ref=e769] [cursor=pointer]:
+                - generic [ref=e96]: 📄
+                - generic [ref=e97]: ProtokolInspekce24826.pdf
+                - generic [ref=e98]: 96%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 96%" [ref=e770] [cursor=pointer]:
+                - generic [ref=e100]: 📄
+                - generic [ref=e101]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e102]: 96%
+              - button "📄 ProtokolInspekce24826.pdf 96%" [ref=e771] [cursor=pointer]:
+                - generic [ref=e104]: 📄
+                - generic [ref=e105]: ProtokolInspekce24826.pdf
+                - generic [ref=e106]: 96%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 95%" [ref=e772] [cursor=pointer]:
+                - generic [ref=e108]: 📄
+                - generic [ref=e109]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e110]: 95%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 95%" [ref=e773] [cursor=pointer]:
+                - generic [ref=e112]: 📄
+                - generic [ref=e113]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e114]: 95%
+              - button "📄 ProtokolInspekce24826.pdf 95%" [ref=e774] [cursor=pointer]:
+                - generic [ref=e116]: 📄
+                - generic [ref=e117]: ProtokolInspekce24826.pdf
+                - generic [ref=e118]: 95%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 94%" [ref=e775] [cursor=pointer]:
+                - generic [ref=e120]: 📄
+                - generic [ref=e121]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e122]: 94%
+              - button "📄 ProtokolInspekce24826.pdf 94%" [ref=e776] [cursor=pointer]:
+                - generic [ref=e124]: 📄
+                - generic [ref=e125]: ProtokolInspekce24826.pdf
+                - generic [ref=e126]: 94%
+              - button "📄 ProtokolInspekce24826.pdf 94%" [ref=e777] [cursor=pointer]:
+                - generic [ref=e128]: 📄
+                - generic [ref=e129]: ProtokolInspekce24826.pdf
+                - generic [ref=e130]: 94%
+          - generic [ref=e131]: 13:05
+        - generic [ref=e183]:
+          - generic [ref=e184]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e185]: 13:07
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - paragraph [ref=e188]: Omlouvám se, ale nemohu vyhledávat konkrétní životopisy. Doporučuji využít profesionální sítě jako LinkedIn či pracovní portály, kde můžete zadat jazykové dovednosti jako kritérium vyhledávání.
+            - generic [ref=e189]:
+              - button "📄 ProtokolInspekceSCenami24826.pdf 100%" [ref=e778] [cursor=pointer]:
+                - generic [ref=e191]: 📄
+                - generic [ref=e192]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e193]: 100%
+              - button "📄 ProtokolInspekce24826.pdf 96%" [ref=e779] [cursor=pointer]:
+                - generic [ref=e195]: 📄
+                - generic [ref=e196]: ProtokolInspekce24826.pdf
+                - generic [ref=e197]: 96%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 96%" [ref=e780] [cursor=pointer]:
+                - generic [ref=e199]: 📄
+                - generic [ref=e200]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e201]: 96%
+              - button "📄 ProtokolInspekce24826.pdf 96%" [ref=e781] [cursor=pointer]:
+                - generic [ref=e203]: 📄
+                - generic [ref=e204]: ProtokolInspekce24826.pdf
+                - generic [ref=e205]: 96%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 95%" [ref=e782] [cursor=pointer]:
+                - generic [ref=e207]: 📄
+                - generic [ref=e208]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e209]: 95%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 95%" [ref=e783] [cursor=pointer]:
+                - generic [ref=e211]: 📄
+                - generic [ref=e212]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e213]: 95%
+              - button "📄 ProtokolInspekce24826.pdf 95%" [ref=e784] [cursor=pointer]:
+                - generic [ref=e215]: 📄
+                - generic [ref=e216]: ProtokolInspekce24826.pdf
+                - generic [ref=e217]: 95%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 94%" [ref=e785] [cursor=pointer]:
+                - generic [ref=e219]: 📄
+                - generic [ref=e220]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e221]: 94%
+              - button "📄 ProtokolInspekce24826.pdf 94%" [ref=e786] [cursor=pointer]:
+                - generic [ref=e223]: 📄
+                - generic [ref=e224]: ProtokolInspekce24826.pdf
+                - generic [ref=e225]: 94%
+              - button "📄 ProtokolInspekce24826.pdf 94%" [ref=e787] [cursor=pointer]:
+                - generic [ref=e227]: 📄
+                - generic [ref=e228]: ProtokolInspekce24826.pdf
+                - generic [ref=e229]: 94%
+          - generic [ref=e230]: 13:07
+        - generic [ref=e281]:
+          - generic [ref=e282]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e283]: 13:10
+        - generic [ref=e284]:
+          - generic [ref=e285]:
+            - paragraph [ref=e286]: Omlouvám se, ale nemám možnost prohledávat nebo získávat konkrétní životopisy. Doporučuji použít platformy jako LinkedIn, Jobs.cz nebo jiné pracovní portály, kde můžete vyhledávat a filtrovat kandidáty podle jazykových schopností, včetně francouzštiny.
+            - generic [ref=e287]:
+              - button "📄 ProtokolInspekceSCenami24826.pdf 100%" [ref=e788] [cursor=pointer]:
+                - generic [ref=e289]: 📄
+                - generic [ref=e290]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e291]: 100%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 98%" [ref=e789] [cursor=pointer]:
+                - generic [ref=e293]: 📄
+                - generic [ref=e294]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e295]: 98%
+              - button "📄 ProtokolInspekce24826.pdf 97%" [ref=e790] [cursor=pointer]:
+                - generic [ref=e297]: 📄
+                - generic [ref=e298]: ProtokolInspekce24826.pdf
+                - generic [ref=e299]: 97%
+              - button "📄 ProtokolInspekce24826.pdf 95%" [ref=e791] [cursor=pointer]:
+                - generic [ref=e301]: 📄
+                - generic [ref=e302]: ProtokolInspekce24826.pdf
+                - generic [ref=e303]: 95%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 94%" [ref=e792] [cursor=pointer]:
+                - generic [ref=e305]: 📄
+                - generic [ref=e306]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e307]: 94%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 92%" [ref=e793] [cursor=pointer]:
+                - generic [ref=e309]: 📄
+                - generic [ref=e310]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e311]: 92%
+              - button "📄 ProtokolInspekce24826.pdf 91%" [ref=e794] [cursor=pointer]:
+                - generic [ref=e313]: 📄
+                - generic [ref=e314]: ProtokolInspekce24826.pdf
+                - generic [ref=e315]: 91%
+              - button "📄 ProtokolInspekceSCenami24826.pdf 90%" [ref=e795] [cursor=pointer]:
+                - generic [ref=e317]: 📄
+                - generic [ref=e318]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e319]: 90%
+              - button "📄 ProtokolInspekce24826.pdf 88%" [ref=e796] [cursor=pointer]:
+                - generic [ref=e321]: 📄
+                - generic [ref=e322]: ProtokolInspekce24826.pdf
+                - generic [ref=e323]: 88%
+              - button "📄 ProtokolInspekce24826.pdf 87%" [ref=e797] [cursor=pointer]:
+                - generic [ref=e325]: 📄
+                - generic [ref=e326]: ProtokolInspekce24826.pdf
+                - generic [ref=e327]: 87%
+          - generic [ref=e328]: 13:10
+        - generic [ref=e379]:
+          - generic [ref=e380]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e381]: 13:12
+        - generic [ref=e382]:
+          - generic [ref=e383]:
+            - paragraph [ref=e384]: Omlouvám se, ale v poskytnutém kontextu nejsou žádné informace o lidech, kteří umí francouzsky. Doporučuji hledat na profesionálních platformách nebo pracovních portálech, kde můžete filtrovat podle jazykových dovedností.
+            - generic [ref=e385]:
+              - button "📄 21796843.pdf 100%" [ref=e798] [cursor=pointer]:
+                - generic [ref=e387]: 📄
+                - generic [ref=e388]: 21796843.pdf
+                - generic [ref=e389]: 100%
+              - button "📄 10329506.pdf 100%" [ref=e799] [cursor=pointer]:
+                - generic [ref=e391]: 📄
+                - generic [ref=e392]: 10329506.pdf
+                - generic [ref=e393]: 100%
+              - button "📄 99124477.pdf 98%" [ref=e800] [cursor=pointer]:
+                - generic [ref=e395]: 📄
+                - generic [ref=e396]: 99124477.pdf
+                - generic [ref=e397]: 98%
+              - button "📄 10329506.pdf 98%" [ref=e801] [cursor=pointer]:
+                - generic [ref=e399]: 📄
+                - generic [ref=e400]: 10329506.pdf
+                - generic [ref=e401]: 98%
+              - button "📄 33286293.pdf 97%" [ref=e802] [cursor=pointer]:
+                - generic [ref=e403]: 📄
+                - generic [ref=e404]: 33286293.pdf
+                - generic [ref=e405]: 97%
+              - button "📄 10329506.pdf 97%" [ref=e803] [cursor=pointer]:
+                - generic [ref=e407]: 📄
+                - generic [ref=e408]: 10329506.pdf
+                - generic [ref=e409]: 97%
+              - button "📄 99124477.pdf 95%" [ref=e804] [cursor=pointer]:
+                - generic [ref=e411]: 📄
+                - generic [ref=e412]: 99124477.pdf
+                - generic [ref=e413]: 95%
+              - button "📄 10909673.pdf 95%" [ref=e805] [cursor=pointer]:
+                - generic [ref=e415]: 📄
+                - generic [ref=e416]: 10909673.pdf
+                - generic [ref=e417]: 95%
+              - button "📄 19911786.pdf 94%" [ref=e806] [cursor=pointer]:
+                - generic [ref=e419]: 📄
+                - generic [ref=e420]: 19911786.pdf
+                - generic [ref=e421]: 94%
+              - button "📄 10909673.pdf 94%" [ref=e807] [cursor=pointer]:
+                - generic [ref=e423]: 📄
+                - generic [ref=e424]: 10909673.pdf
+                - generic [ref=e425]: 94%
+          - generic [ref=e426]: 13:12
+        - generic [ref=e477]:
+          - generic [ref=e478]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e479]: 13:15
+        - generic [ref=e480]:
+          - generic [ref=e481]:
+            - paragraph [ref=e482]: Omlouvám se, ale v dostupném kontextu nejsou informace o lidech, kteří umí francouzsky. Doporučuji využít kariérní platformy jako LinkedIn, kde můžete vyhledávat kandidáty podle jejich jazykových dovedností.
+            - generic [ref=e483]:
+              - button "📄 21796843.pdf 100%" [ref=e808] [cursor=pointer]:
+                - generic [ref=e485]: 📄
+                - generic [ref=e486]: 21796843.pdf
+                - generic [ref=e487]: 100%
+              - button "📄 99124477.pdf 98%" [ref=e809] [cursor=pointer]:
+                - generic [ref=e489]: 📄
+                - generic [ref=e490]: 99124477.pdf
+                - generic [ref=e491]: 98%
+              - button "📄 33286293.pdf 97%" [ref=e810] [cursor=pointer]:
+                - generic [ref=e493]: 📄
+                - generic [ref=e494]: 33286293.pdf
+                - generic [ref=e495]: 97%
+              - button "📄 99124477.pdf 95%" [ref=e811] [cursor=pointer]:
+                - generic [ref=e497]: 📄
+                - generic [ref=e498]: 99124477.pdf
+                - generic [ref=e499]: 95%
+              - button "📄 19911786.pdf 94%" [ref=e812] [cursor=pointer]:
+                - generic [ref=e501]: 📄
+                - generic [ref=e502]: 19911786.pdf
+                - generic [ref=e503]: 94%
+              - button "📄 36905896.pdf 92%" [ref=e813] [cursor=pointer]:
+                - generic [ref=e505]: 📄
+                - generic [ref=e506]: 36905896.pdf
+                - generic [ref=e507]: 92%
+              - button "📄 43375498.pdf 91%" [ref=e814] [cursor=pointer]:
+                - generic [ref=e509]: 📄
+                - generic [ref=e510]: 43375498.pdf
+                - generic [ref=e511]: 91%
+              - button "📄 25200253.pdf 90%" [ref=e815] [cursor=pointer]:
+                - generic [ref=e513]: 📄
+                - generic [ref=e514]: 25200253.pdf
+                - generic [ref=e515]: 90%
+              - button "📄 23323001.pdf 88%" [ref=e816] [cursor=pointer]:
+                - generic [ref=e517]: 📄
+                - generic [ref=e518]: 23323001.pdf
+                - generic [ref=e519]: 88%
+              - button "📄 17189156.pdf 87%" [ref=e817] [cursor=pointer]:
+                - generic [ref=e521]: 📄
+                - generic [ref=e522]: 17189156.pdf
+                - generic [ref=e523]: 87%
+              - button "📄 25200253.pdf 86%" [ref=e818] [cursor=pointer]:
+                - generic [ref=e525]: 📄
+                - generic [ref=e526]: 25200253.pdf
+                - generic [ref=e527]: 86%
+              - button "📄 17189156.pdf 85%" [ref=e819] [cursor=pointer]:
+                - generic [ref=e529]: 📄
+                - generic [ref=e530]: 17189156.pdf
+                - generic [ref=e531]: 85%
+              - button "📄 18369400.pdf 84%" [ref=e820] [cursor=pointer]:
+                - generic [ref=e533]: 📄
+                - generic [ref=e534]: 18369400.pdf
+                - generic [ref=e535]: 84%
+              - button "📄 87867370.pdf 82%" [ref=e821] [cursor=pointer]:
+                - generic [ref=e537]: 📄
+                - generic [ref=e538]: 87867370.pdf
+                - generic [ref=e539]: 82%
+              - button "📄 43375498.pdf 81%" [ref=e822] [cursor=pointer]:
+                - generic [ref=e541]: 📄
+                - generic [ref=e542]: 43375498.pdf
+                - generic [ref=e543]: 81%
+          - generic [ref=e544]: 13:15
+        - generic [ref=e621]:
+          - generic [ref=e622]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e623]: 13:17
+        - generic [ref=e624]:
+          - generic [ref=e625]:
+            - paragraph [ref=e626]: "Na základě poskytnutého kontextu jsou zde osoby, které mají dovednosti ve francouzštině:"
+            - list [ref=e627]:
+              - listitem [ref=e628]: "Dokument 28989677.pdf: Osoba má mezistupně pokročilé dovednosti ve francouzštině (úroveň DELF B1)."
+              - listitem [ref=e629]: "Dokument 17213671.pdf: Osoba je schopna číst a psát ve francouzštině."
+            - paragraph [ref=e630]: Pokud potřebujete více informací, doporučuji použít profesní sociální sítě nebo pracovní portály k hledání dalších kandidátů.
+            - generic [ref=e631]:
+              - button "📄 17189156.pdf 100%" [ref=e823] [cursor=pointer]:
+                - generic [ref=e633]: 📄
+                - generic [ref=e634]: 17189156.pdf
+                - generic [ref=e635]: 100%
+              - button "📄 19911786.pdf 61%" [ref=e824] [cursor=pointer]:
+                - generic [ref=e637]: 📄
+                - generic [ref=e638]: 19911786.pdf
+                - generic [ref=e639]: 61%
+              - button "📄 17213671.pdf 61%" [ref=e825] [cursor=pointer]:
+                - generic [ref=e641]: 📄
+                - generic [ref=e642]: 17213671.pdf
+                - generic [ref=e643]: 61%
+              - button "📄 30127072.pdf 60%" [ref=e826] [cursor=pointer]:
+                - generic [ref=e645]: 📄
+                - generic [ref=e646]: 30127072.pdf
+                - generic [ref=e647]: 60%
+              - button "📄 28989677.pdf 60%" [ref=e827] [cursor=pointer]:
+                - generic [ref=e649]: 📄
+                - generic [ref=e650]: 28989677.pdf
+                - generic [ref=e651]: 60%
+              - button "📄 43375498.pdf 59%" [ref=e828] [cursor=pointer]:
+                - generic [ref=e653]: 📄
+                - generic [ref=e654]: 43375498.pdf
+                - generic [ref=e655]: 59%
+              - button "📄 28989677.pdf 59%" [ref=e829] [cursor=pointer]:
+                - generic [ref=e657]: 📄
+                - generic [ref=e658]: 28989677.pdf
+                - generic [ref=e659]: 59%
+              - button "📄 21796843.pdf 58%" [ref=e830] [cursor=pointer]:
+                - generic [ref=e661]: 📄
+                - generic [ref=e662]: 21796843.pdf
+                - generic [ref=e663]: 58%
+              - button "📄 11262933.pdf 58%" [ref=e831] [cursor=pointer]:
+                - generic [ref=e665]: 📄
+                - generic [ref=e666]: 11262933.pdf
+                - generic [ref=e667]: 58%
+              - button "📄 25080805.pdf 57%" [ref=e832] [cursor=pointer]:
+                - generic [ref=e669]: 📄
+                - generic [ref=e670]: 25080805.pdf
+                - generic [ref=e671]: 57%
+              - button "📄 11266906.pdf 57%" [ref=e833] [cursor=pointer]:
+                - generic [ref=e673]: 📄
+                - generic [ref=e674]: 11266906.pdf
+                - generic [ref=e675]: 57%
+              - button "📄 23323001.pdf 56%" [ref=e834] [cursor=pointer]:
+                - generic [ref=e677]: 📄
+                - generic [ref=e678]: 23323001.pdf
+                - generic [ref=e679]: 56%
+              - button "📄 11266906.pdf 56%" [ref=e835] [cursor=pointer]:
+                - generic [ref=e681]: 📄
+                - generic [ref=e682]: 11266906.pdf
+                - generic [ref=e683]: 56%
+              - button "📄 87867370.pdf 56%" [ref=e836] [cursor=pointer]:
+                - generic [ref=e685]: 📄
+                - generic [ref=e686]: 87867370.pdf
+                - generic [ref=e687]: 56%
+              - button "📄 11266906.pdf 56%" [ref=e837] [cursor=pointer]:
+                - generic [ref=e689]: 📄
+                - generic [ref=e690]: 11266906.pdf
+                - generic [ref=e691]: 56%
+          - generic [ref=e692]: 13:17
+        - generic [ref=e838]:
+          - generic [ref=e839]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e840]: 13:20
+        - generic [ref=e841]:
+          - generic [ref=e842]:
+            - paragraph [ref=e843]: "Na základě poskytnutého kontextu je zde jeden dokument, ve kterém se uvádějí francouzské jazykové dovednosti:"
+            - list [ref=e844]:
+              - listitem [ref=e845]: V dokumentu 29839396.pdf je zmíněno, že osoba umí francouzsky.
+            - paragraph [ref=e846]: Pokud potřebujete více informací, doporučuji zkontrolovat detailně jednotlivé dokumenty nebo použít profesionální sítě pro širší vyhledávání.
+            - generic [ref=e847]:
+              - button "📄 19911786.pdf 100%" [ref=e848] [cursor=pointer]:
+                - generic [ref=e849]: 📄
+                - generic [ref=e850]: 19911786.pdf
+                - generic [ref=e851]: 100%
+              - button "📄 17189156.pdf 99%" [ref=e852] [cursor=pointer]:
+                - generic [ref=e853]: 📄
+                - generic [ref=e854]: 17189156.pdf
+                - generic [ref=e855]: 99%
+              - button "📄 33286293.pdf 97%" [ref=e856] [cursor=pointer]:
+                - generic [ref=e857]: 📄
+                - generic [ref=e858]: 33286293.pdf
+                - generic [ref=e859]: 97%
+              - button "📄 14391434.pdf 95%" [ref=e860] [cursor=pointer]:
+                - generic [ref=e861]: 📄
+                - generic [ref=e862]: 14391434.pdf
+                - generic [ref=e863]: 95%
+              - button "📄 26987539.pdf 91%" [ref=e864] [cursor=pointer]:
+                - generic [ref=e865]: 📄
+                - generic [ref=e866]: 26987539.pdf
+                - generic [ref=e867]: 91%
+              - button "📄 15856762.pdf 91%" [ref=e868] [cursor=pointer]:
+                - generic [ref=e869]: 📄
+                - generic [ref=e870]: 15856762.pdf
+                - generic [ref=e871]: 91%
+              - button "📄 21796843.pdf 57%" [ref=e872] [cursor=pointer]:
+                - generic [ref=e873]: 📄
+                - generic [ref=e874]: 21796843.pdf
+                - generic [ref=e875]: 57%
+              - button "📄 29839396.pdf 57%" [ref=e876] [cursor=pointer]:
+                - generic [ref=e877]: 📄
+                - generic [ref=e878]: 29839396.pdf
+                - generic [ref=e879]: 57%
+              - button "📄 99124477.pdf 56%" [ref=e880] [cursor=pointer]:
+                - generic [ref=e881]: 📄
+                - generic [ref=e882]: 99124477.pdf
+                - generic [ref=e883]: 56%
+              - button "📄 17213671.pdf 56%" [ref=e884] [cursor=pointer]:
+                - generic [ref=e885]: 📄
+                - generic [ref=e886]: 17213671.pdf
+                - generic [ref=e887]: 56%
+              - button "📄 14391434.pdf 55%" [ref=e888] [cursor=pointer]:
+                - generic [ref=e889]: 📄
+                - generic [ref=e890]: 14391434.pdf
+                - generic [ref=e891]: 55%
+              - button "📄 99124477.pdf 54%" [ref=e892] [cursor=pointer]:
+                - generic [ref=e893]: 📄
+                - generic [ref=e894]: 99124477.pdf
+                - generic [ref=e895]: 54%
+              - button "📄 14391434.pdf 54%" [ref=e896] [cursor=pointer]:
+                - generic [ref=e897]: 📄
+                - generic [ref=e898]: 14391434.pdf
+                - generic [ref=e899]: 54%
+              - button "📄 43375498.pdf 53%" [ref=e900] [cursor=pointer]:
+                - generic [ref=e901]: 📄
+                - generic [ref=e902]: 43375498.pdf
+                - generic [ref=e903]: 53%
+              - button "📄 36905896.pdf 52%" [ref=e904] [cursor=pointer]:
+                - generic [ref=e905]: 📄
+                - generic [ref=e906]: 36905896.pdf
+                - generic [ref=e907]: 52%
+          - generic [ref=e908]: 13:20
+      - generic [ref=e61]:
+        - generic [ref=e63]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [ref=e64]
+          - button "↑" [disabled] [ref=e65]
+        - paragraph [ref=e66]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e68]:
+      - generic [ref=e69]:
+        - button "Zdroje (15)" [ref=e545] [cursor=pointer]
+        - button "Trace" [ref=e71] [cursor=pointer]
+        - button "Náklady" [ref=e72] [cursor=pointer]
+        - button "✕" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - generic [ref=e909]:
+          - generic [ref=e910]:
+            - heading "[Zdroj 1] 19911786.pdf" [level=5] [ref=e911]
+            - generic [ref=e912]: 100%
+          - paragraph [ref=e913]: Executive, Certified Trainer of Adult Leadership BIRMINGHAM AREA COUNCIL OF CAMPFIRE - Recruitment Coordinator BIG BROTHERS/BIG SISTERS OF Tift Area - Caseworker/PR Assistant. Education Bachelor of A
+        - generic [ref=e914]:
+          - generic [ref=e915]:
+            - heading "[Zdroj 2] 17189156.pdf" [level=5] [ref=e916]
+            - generic [ref=e917]: 99%
+          - paragraph [ref=e918]: to go over any updates and options on how to improve our customer experience and present the conversation button to customers. Covering other branches while management is out of the branch. Attending
+        - generic [ref=e919]:
+          - generic [ref=e920]:
+            - heading "[Zdroj 3] 33286293.pdf" [level=5] [ref=e921]
+            - generic [ref=e922]: 97%
+          - paragraph [ref=e923]: public speaking, Reading, SAT, proficient in Spanish, Strategic Additional Information LEADERSHIP AND EXTRACURRICULAR ACTIVITIES Sigma Nu Fraternity, Philanthropy Chair and Inaugural Honor Board Membe
+        - generic [ref=e924]:
+          - generic [ref=e925]:
+            - heading "[Zdroj 4] 14391434.pdf" [level=5] [ref=e926]
+            - generic [ref=e927]: 95%
+          - paragraph [ref=e928]: "ï¼ City , State Public Administration Bachelor of Science : Human Development and Family Studies Indiana University ï¼ City , State Human Development Family Studies Family Life Educator Certificati"
+        - generic [ref=e929]:
+          - generic [ref=e930]:
+            - heading "[Zdroj 5] 26987539.pdf" [level=5] [ref=e931]
+            - generic [ref=e932]: 91%
+          - paragraph [ref=e933]: "Arts : Sociology & Dance Washington State University Social Sciences Wells Fargo Bank N.A ï¼ City , State Business & Personal Banker Academy Entrepreneurship in Business S.A.F.E. Registered Financial"
+        - generic [ref=e934]:
+          - generic [ref=e935]:
+            - heading "[Zdroj 6] 15856762.pdf" [level=5] [ref=e936]
+            - generic [ref=e937]: 91%
+          - paragraph [ref=e938]: 2013 Pepperdine University, Graziadio School of Business and Management City , State Private Capital Markets Languages Speak and write Spanish fluently. Professional Affiliations Chairman of the Boar
+        - generic [ref=e939]:
+          - generic [ref=e940]:
+            - heading "[Zdroj 7] 21796843.pdf" [level=5] [ref=e941]
+            - generic [ref=e942]: 57%
+          - paragraph [ref=e943]: "Education Administration â— Recipient, Isaacson Scholarship for Graduate Work in Education and Rising Star Award â— Omicron Delta Kappa Leadership Organization B.S. : History B.S. in History - Recip"
+        - generic [ref=e944]:
+          - generic [ref=e945]:
+            - heading "[Zdroj 8] 29839396.pdf" [level=5] [ref=e946]
+            - generic [ref=e947]: 57%
+          - paragraph [ref=e948]: statement). Responsibilities. Action; impact. Action; impact. ASSOCIATION CITY, STATE POSITION MONTH, YEAR - MONTH, YEAR Responsibilities. Action; impact. Interests CADET FOR A DAY, INC. COLORADO SPRI
+        - generic [ref=e949]:
+          - generic [ref=e950]:
+            - heading "[Zdroj 9] 99124477.pdf" [level=5] [ref=e951]
+            - generic [ref=e952]: 56%
+          - paragraph [ref=e953]: "It's a WEB based solution, which supports different formats (BRIO, HTML, and L123). PROJECT: LDS (LEGACY DATA SYSTEMS) Developer Oct 2007 - Mar 2009 Client : IBM, Germany Platform : Z/OS. Tools : Spuf"
+        - generic [ref=e954]:
+          - generic [ref=e955]:
+            - heading "[Zdroj 10] 17213671.pdf" [level=5] [ref=e956]
+            - generic [ref=e957]: 56%
+          - paragraph [ref=e958]: Certified Senior Teller 07/2012 to 05/2013 Maintained appropriate cash limits, cashed checks, established deposits, and issued cashier's checks, cash orders, traveller's checks, money advances, and f
+        - generic [ref=e959]:
+          - generic [ref=e960]:
+            - heading "[Zdroj 11] 14391434.pdf" [level=5] [ref=e961]
+            - generic [ref=e962]: 55%
+          - paragraph [ref=e963]: Prepare clear, concise and complete reports and other written correspondence; Establish and maintain effective working relationships with those contacted in the course of the work. CBS Banking Represe
+        - generic [ref=e964]:
+          - generic [ref=e965]:
+            - heading "[Zdroj 12] 99124477.pdf" [level=5] [ref=e966]
+            - generic [ref=e967]: 54%
+          - paragraph [ref=e968]: current functionality of HUB, HSBC has decided to include additional functionality in the OHCB to meet One HSBC solution. Currently 53 countries uses HUB as their primary banking system. OHCB architec
+        - generic [ref=e969]:
+          - generic [ref=e970]:
+            - heading "[Zdroj 13] 14391434.pdf" [level=5] [ref=e971]
+            - generic [ref=e972]: 54%
+          - paragraph [ref=e973]: skills, including but not limited to, speaking with customers over the phone, assessing their needs, researching information on the computer, and documenting information, all at one time. Assistant So
+        - generic [ref=e974]:
+          - generic [ref=e975]:
+            - heading "[Zdroj 14] 43375498.pdf" [level=5] [ref=e976]
+            - generic [ref=e977]: 53%
+          - paragraph [ref=e978]: it into QCD Quality Coaching and Development. We each had our own teams that were made of multiple Supervisors and their employees. Reviewed calls for performance and compliance to procedures. Met wit
+        - generic [ref=e979]:
+          - generic [ref=e980]:
+            - heading "[Zdroj 15] 36905896.pdf" [level=5] [ref=e981]
+            - generic [ref=e982]: 52%
+          - paragraph [ref=e983]: City , State Remained up to date for developments and changes in products, services, policies and procedures by reading job aid guides, attending briefing/meetings and completing courses. Participated

@@ -10,9 +10,13 @@ export interface ChatMessage {
 }
 
 export interface Source {
+  id?: string
   title: string
   snippet: string
   score: number
+  sourceType?: string
+  content?: string
+  metadata?: Record<string, unknown>
   url?: string
 }
 
@@ -40,7 +44,7 @@ export type SseEvent =
   | { type: 'token'; content: string }
   | { type: 'done'; input_tokens: number; output_tokens: number; conversation_id: string }
   | { type: 'error'; message: string }
-  | { type: 'sources'; sources: Source[] }
+  | { type: 'sources'; sources: Array<{ id: string; title: string; score: number; content: string; sourceType: string; metadata: Record<string, unknown> }> }
   | { type: 'workflow'; steps: WorkflowStep[]; current: number }
   | { type: 'hitl'; ticket: HitlTicket }
 

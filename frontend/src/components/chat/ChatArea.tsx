@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import type { ChatMessage, HitlTicket, WorkflowStep } from '../../types.ts'
+import type { ChatMessage, HitlTicket, WorkflowStep, Source } from '../../types.ts'
 import Message from './Message.tsx'
 import HitlCard from '../hitl/HitlCard.tsx'
 import ProgressStrip from '../workflow/ProgressStrip.tsx'
@@ -11,6 +11,7 @@ interface ChatAreaProps {
   workflowSteps: WorkflowStep[]
   workflowCurrent: number
   onHitlDecision: (ticketId: string, decision: 'approve' | 'reject' | 'modify') => void
+  onSourceClick?: (source: Source) => void
 }
 
 function WelcomeScreen() {
@@ -39,7 +40,7 @@ function WelcomeScreen() {
 
 export default function ChatArea({
   messages, streamingContent, pendingHitl,
-  workflowSteps, workflowCurrent, onHitlDecision,
+  workflowSteps, workflowCurrent, onHitlDecision, onSourceClick,
 }: ChatAreaProps) {
   const bottomRef = useRef<HTMLDivElement>(null)
 
@@ -55,7 +56,7 @@ export default function ChatArea({
         <WelcomeScreen />
       ) : (
         <>
-          {messages.map(msg => <Message key={msg.id} message={msg} />)}
+          {messages.map(msg => <Message key={msg.id} message={msg} onSourceClick={onSourceClick} />)}
 
           {workflowSteps.length > 0 && (
             <ProgressStrip steps={workflowSteps} current={workflowCurrent} />

@@ -1,0 +1,60 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+    - main [ref=e37]:
+      - generic [ref=e38]:
+        - generic [ref=e39]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e40] [cursor=pointer]
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - paragraph [ref=e87]:
+            - strong [ref=e88]: "Dostupné příkazy:"
+          - paragraph [ref=e89]: /help — zobrazí tuto nápovědu /clear — vymaže konverzaci
+          - paragraph [ref=e90]:
+            - strong [ref=e91]: "Profily:"
+            - text: 💬 Obecný asistent — dotazy, analýza, generování textu 📄 Analýza dokumentu — RAG vyhledávání, citace, porovnání ⚙️ Automatizace procesu — protokoly a HITL workflow
+          - paragraph [ref=e92]:
+            - strong [ref=e93]: "Klávesové zkratky:"
+            - text: Enter — odeslat zprávu Shift+Enter — nový řádek
+        - generic [ref=e94]: 23:06
+      - generic [ref=e60]:
+        - generic [ref=e62]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [active] [ref=e63]
+          - button "↑" [disabled] [ref=e64]
+        - paragraph [ref=e65]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e67]:
+      - generic [ref=e68]:
+        - button "Zdroje" [ref=e69] [cursor=pointer]
+        - button "Trace" [ref=e70] [cursor=pointer]
+        - button "Náklady" [ref=e71] [cursor=pointer]
+        - button "✕" [ref=e72] [cursor=pointer]
+      - paragraph [ref=e74]: Žádné zdroje v této odpovědi

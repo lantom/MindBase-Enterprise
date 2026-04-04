@@ -1,5 +1,5 @@
 import { useState, useCallback, useRef, useEffect } from 'react'
-import { startChat, respondToHitl, uploadDocument } from '../api/client.ts'
+import { startChat, respondToHitl, uploadDocument, createConversation, appendConversationMessage, generateTitle, updateConversationTitle } from '../api/client.ts'
 import { consumeSseStream } from '../api/stream.ts'
 import type { ChatMessage, ChatProfile, Source, WorkflowStep, HitlTicket, TokenUsage } from '../types.ts'
 
@@ -14,7 +14,9 @@ export interface UseChatReturn {
   tokenUsage: TokenUsage
   conversationId: string
   sendMessage: (text: string) => Promise<void>
+  addLocalMessage: (content: string) => void
   clearChat: () => void
+  loadConversation: (id: string, messages: ChatMessage[]) => void
   handleHitl: (ticketId: string, decision: 'approve' | 'reject' | 'modify') => Promise<void>
   handleUpload: (file: File) => Promise<void>
 }
@@ -32,9 +34,10 @@ export function useChat(profile: ChatProfile = 'general'): UseChatReturn {
   const [workflowCurrent, setWorkflowCurrent] = useState(-1)
   const [pendingHitl, setPendingHitl] = useState<HitlTicket | null>(null)
   const [tokenUsage, setTokenUsage] = useState<TokenUsage>({ inputTokens: 0, outputTokens: 0 })
-  const [conversationId] = useState(generateId)
+  const [conversationId, setConversationId] = useState<string>(generateId)
   const abortRef = useRef<AbortController | null>(null)
   const isStreamingRef = useRef(false)
+  const conversationCreatedRef = useRef(false)
 
   useEffect(() => {
     return () => {
@@ -65,6 +68,17 @@ export function useChat(profile: ChatProfile = 'general'): UseChatReturn {
       content: m.content,
     }))
 
+    // Persist conversation on first message
+    if (!conversationCreatedRef.current) {
+      conversationCreatedRef.current = true
+      const tempTitle = text.slice(0, 40)
+      createConversation(conversationId, tempTitle)
+        .then(() => generateTitle(text))
+        .then(title => updateConversationTitle(conversationId, title))
+        .catch(() => {/* non-fatal */})
+    }
+    appendConversationMessage(conversationId, 'user', text).catch(() => {/* non-fatal */})
+
     let accumulated = ''
     let msgSources: Source[] = []
 
@@ -83,8 +97,17 @@ export function useChat(profile: ChatProfile = 'general'): UseChatReturn {
             accumulated += event.content
             setStreamingContent(accumulated)
           } else if (event.type === 'sources') {
-            msgSources = event.sources
-            setSources(event.sources)
+            const mapped: Source[] = event.sources.map(s => ({
+              id: s.id,
+              title: s.title,
+              snippet: s.content,
+              score: s.score,
+              sourceType: s.sourceType,
+              content: s.content,
+              metadata: s.metadata,
+            }))
+            msgSources = mapped
+            setSources(mapped)
           } else if (event.type === 'workflow') {
             setWorkflowSteps(event.steps)
             setWorkflowCurrent(event.current)
@@ -119,6 +142,7 @@ export function useChat(profile: ChatProfile = 'general'): UseChatReturn {
           sources: msgSources,
         }
         setMessages(prev => [...prev, assistantMsg])
+        appendConversationMessage(conversationId, 'assistant', accumulated).catch(() => {/* non-fatal */})
       }
       setStreamingContent('')
       setIsStreaming(false)
@@ -127,6 +151,15 @@ export function useChat(profile: ChatProfile = 'general'): UseChatReturn {
       isStreamingRef.current = false
     }
   }, [messages, profile, conversationId])
+
+  const addLocalMessage = useCallback((content: string) => {
+    setMessages(prev => [...prev, {
+      id: generateId(),
+      role: 'assistant',
+      content,
+      timestamp: Date.now(),
+    }])
+  }, [])
 
   const clearChat = useCallback(() => {
     abortRef.current?.abort()
@@ -139,6 +172,23 @@ export function useChat(profile: ChatProfile = 'general'): UseChatReturn {
     setWorkflowCurrent(-1)
     setPendingHitl(null)
     setTokenUsage({ inputTokens: 0, outputTokens: 0 })
+    setConversationId(generateId())
+    conversationCreatedRef.current = false
+  }, [])
+
+  const loadConversation = useCallback((id: string, msgs: ChatMessage[]) => {
+    abortRef.current?.abort()
+    setMessages(msgs)
+    setStreamingContent('')
+    setIsStreaming(false)
+    isStreamingRef.current = false
+    setSources([])
+    setWorkflowSteps([])
+    setWorkflowCurrent(-1)
+    setPendingHitl(null)
+    setTokenUsage({ inputTokens: 0, outputTokens: 0 })
+    setConversationId(id)
+    conversationCreatedRef.current = true // already exists in DB
   }, [])
 
   const handleHitl = useCallback(async (ticketId: string, decision: 'approve' | 'reject' | 'modify'): Promise<void> => {
@@ -176,6 +226,6 @@ export function useChat(profile: ChatProfile = 'general'): UseChatReturn {
     messages, streamingContent, isStreaming,
     sources, workflowSteps, workflowCurrent,
     pendingHitl, tokenUsage, conversationId,
-    sendMessage, clearChat, handleHitl, handleUpload,
+    sendMessage, addLocalMessage, clearChat, loadConversation, handleHitl, handleUpload,
   }
 }

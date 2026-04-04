@@ -1,0 +1,71 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Světlý režim" [active] [ref=e79] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: MB
+        - generic [ref=e22]:
+          - generic [ref=e23]: MindBase Enterprise
+          - generic [ref=e24]: v5 · On-prem
+      - generic [ref=e25]:
+        - generic [ref=e26]: Konverzace
+        - button "+ Nová konverzace" [ref=e27] [cursor=pointer]:
+          - generic [ref=e28]: +
+          - generic [ref=e29]: Nová konverzace
+        - generic [ref=e30]: Navigace
+        - link "📊 Observer" [ref=e31] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e32]: 📊
+          - generic [ref=e33]: Observer
+        - link "⚙️ Protokoly" [ref=e34] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e35]: ⚙️
+          - generic [ref=e36]: Protokoly
+        - link "📋 Procesy" [ref=e37] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e38]: 📋
+          - generic [ref=e39]: Procesy
+    - main [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e45] [cursor=pointer]
+      - generic [ref=e47]:
+        - generic [ref=e48]: MB
+        - heading "Dobrý den!" [level=2] [ref=e49]
+        - paragraph [ref=e50]: Jsem MindBase Enterprise AI asistent. Jak vám mohu pomoci?
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e53]: 💬
+            - generic [ref=e54]: Obecný asistent
+            - generic [ref=e55]: Dotazy, analýza, generování textu
+          - generic [ref=e56]:
+            - generic [ref=e57]: 📄
+            - generic [ref=e58]: Analýza dokumentu
+            - generic [ref=e59]: RAG vyhledávání, citace, porovnání
+          - generic [ref=e60]:
+            - generic [ref=e61]: ⚙️
+            - generic [ref=e62]: Automatizace procesu
+            - generic [ref=e63]: Protokoly a workflow
+        - paragraph [ref=e64]: Vyberte profil nahoře, nebo rovnou napište dotaz.
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [ref=e67]
+          - button "↑" [disabled] [ref=e68]
+        - paragraph [ref=e69]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e71]:
+      - generic [ref=e72]:
+        - button "Zdroje" [ref=e73] [cursor=pointer]
+        - button "Trace" [ref=e74] [cursor=pointer]
+        - button "Náklady" [ref=e75] [cursor=pointer]
+        - button "✕" [ref=e76] [cursor=pointer]
+      - paragraph [ref=e78]: Žádné zdroje v této odpovědi

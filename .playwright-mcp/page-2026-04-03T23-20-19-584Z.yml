@@ -1,0 +1,103 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+    - main [ref=e37]:
+      - generic [ref=e38]:
+        - generic [ref=e39]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e40] [cursor=pointer]
+      - generic [ref=e41]:
+        - generic [ref=e75]:
+          - generic [ref=e76]: co je MindBase Enterprise?
+          - generic [ref=e77]: 01:19
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - paragraph [ref=e80]: MindBase Enterprise je umělá inteligence navržená pro podnikové použití, která pomáhá s obecným poradenstvím, shrnutími a úkoly. Je zaměřená na efektivitu a přesnost při řešení dotazů a úloh v rámci podnikových procesů.
+            - generic [ref=e81]:
+              - button "📄 21796843.pdf x0.56" [ref=e82] [cursor=pointer]:
+                - generic [ref=e83]: 📄
+                - generic [ref=e84]: 21796843.pdf
+                - generic [ref=e85]: x0.56
+              - button "📄 99124477.pdf x0.55" [ref=e86] [cursor=pointer]:
+                - generic [ref=e87]: 📄
+                - generic [ref=e88]: 99124477.pdf
+                - generic [ref=e89]: x0.55
+              - button "📄 18369400.pdf x0.52" [ref=e90] [cursor=pointer]:
+                - generic [ref=e91]: 📄
+                - generic [ref=e92]: 18369400.pdf
+                - generic [ref=e93]: x0.52
+              - button "📄 31025785.pdf x0.52" [ref=e94] [cursor=pointer]:
+                - generic [ref=e95]: 📄
+                - generic [ref=e96]: 31025785.pdf
+                - generic [ref=e97]: x0.52
+              - button "📄 99124477.pdf x0.51" [active] [ref=e98] [cursor=pointer]:
+                - generic [ref=e99]: 📄
+                - generic [ref=e100]: 99124477.pdf
+                - generic [ref=e101]: x0.51
+              - button "📄 15553584.pdf x0.51" [ref=e102] [cursor=pointer]:
+                - generic [ref=e103]: 📄
+                - generic [ref=e104]: 15553584.pdf
+                - generic [ref=e105]: x0.51
+              - button "📄 17131084.pdf x0.51" [ref=e106] [cursor=pointer]:
+                - generic [ref=e107]: 📄
+                - generic [ref=e108]: 17131084.pdf
+                - generic [ref=e109]: x0.51
+              - button "📄 98965485.pdf x0.50" [ref=e110] [cursor=pointer]:
+                - generic [ref=e111]: 📄
+                - generic [ref=e112]: 98965485.pdf
+                - generic [ref=e113]: x0.50
+              - button "📄 ProtokolInspekce24826.pdf x0.50" [ref=e114] [cursor=pointer]:
+                - generic [ref=e115]: 📄
+                - generic [ref=e116]: ProtokolInspekce24826.pdf
+                - generic [ref=e117]: x0.50
+              - button "📄 ProtokolInspekceSCenami24826.pdf x0.50" [ref=e118] [cursor=pointer]:
+                - generic [ref=e119]: 📄
+                - generic [ref=e120]: ProtokolInspekceSCenami24826.pdf
+                - generic [ref=e121]: x0.50
+          - generic [ref=e122]: 01:19
+      - generic [ref=e60]:
+        - generic [ref=e62]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [ref=e63]
+          - button "↑" [disabled] [ref=e64]
+        - paragraph [ref=e65]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e67]:
+      - generic [ref=e68]:
+        - button "Zdroje (10)" [ref=e123] [cursor=pointer]
+        - button "Trace" [ref=e70] [cursor=pointer]
+        - button "Náklady" [ref=e71] [cursor=pointer]
+        - button "✕" [ref=e72] [cursor=pointer]
+      - generic [ref=e174]:
+        - generic [ref=e175]:
+          - heading "99124477.pdf" [level=4] [ref=e176]
+          - generic [ref=e177]:
+            - generic [ref=e178]: 51%
+            - generic [ref=e179]: Chunk 4 · local-fs
+        - generic [ref=e180]: "current functionality of HUB, HSBC has decided to include additional functionality in the OHCB to meet One HSBC solution. Currently 53 countries uses HUB as their primary banking system. OHCB architecture is totally service based so that it remains very loosely coupled and can interact with other OH (One HSBC) financial product like OH payment, OH forex, OH cards , OHCDM etc easily. This is the flagship project for HSBC and OHCB will be deployed in all the 85+ countries where HSBC is currently in business by year 2020. 2. IBM INDIA PVT LTD, Pune (System Engineer: Mar 2007 - Oct 2010) PROJECT: MIW (MARKETPLACE INFORMATION WAREHOUSE) Developer / DBA Apr 2009 - Oct 2010 Client : IBM, USA Tools : SCLM, RMDS, DB2 Admin Panel, Spufi, QMF, Brio. Platform : Z/OS. Languages : PL1, JCL, VSAM, DB2. Database : DB2 8.0 / 9.0 Team Size : 7 Roles / Responsibilities: DBA Activities (Solving user queries, Loading / Unloading data, Authorization, Execution of Utilities) Change request estimation / updating and scheduling, project metrics management using RPM tool Active participation in Application design. Responsible for Change Request Management, Code development / delivery Creation of BRIO Reports Unit testing and documenting unit test results. Review of program specifications, unit test specifications and unit test results Production Support (L3) / Resolution of abends Description: Marketplace Information Warehouse (MIW) is a part of IW suite of applications. MIW houses multiple sources of data and makes this data easy to use by cleaning, processing, linking, and further defining the data for faster delivery of information that is critical to the business needs of sales and marketing professionals. Data is both licensed from external sources and compiled by IBM internally. MIW receives External data from its Vendors. MIW refines and process raw information received from different vendors into useful information, which is loaded to DB2 tables. IBM sales and marketing team access this data using different online interfaces."

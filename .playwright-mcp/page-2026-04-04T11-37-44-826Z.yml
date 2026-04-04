@@ -1,0 +1,76 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [active] [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+        - button "Vyhledej CV lidí, co umějí francouzsky před 16 min" [ref=e984] [cursor=pointer]:
+          - generic [ref=e985]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e986]: před 16 min
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e41] [cursor=pointer]
+      - generic [ref=e987]:
+        - generic [ref=e988]: MB
+        - heading "Dobrý den!" [level=2] [ref=e989]
+        - paragraph [ref=e990]: Jsem MindBase Enterprise AI asistent. Jak vám mohu pomoci?
+        - generic [ref=e991]:
+          - generic [ref=e992]:
+            - generic [ref=e993]: 💬
+            - generic [ref=e994]: Obecný asistent
+            - generic [ref=e995]: Dotazy, analýza, generování textu
+          - generic [ref=e996]:
+            - generic [ref=e997]: 📄
+            - generic [ref=e998]: Analýza dokumentu
+            - generic [ref=e999]: RAG vyhledávání, citace, porovnání
+          - generic [ref=e1000]:
+            - generic [ref=e1001]: ⚙️
+            - generic [ref=e1002]: Automatizace procesu
+            - generic [ref=e1003]: Protokoly a workflow
+        - paragraph [ref=e1004]: Vyberte profil nahoře, nebo rovnou napište dotaz.
+      - generic [ref=e61]:
+        - generic [ref=e63]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [ref=e64]
+          - button "↑" [disabled] [ref=e65]
+        - paragraph [ref=e66]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e68]:
+      - generic [ref=e69]:
+        - button "Zdroje" [ref=e1005] [cursor=pointer]
+        - button "Trace" [ref=e71] [cursor=pointer]
+        - button "Náklady" [ref=e72] [cursor=pointer]
+        - button "✕" [ref=e73] [cursor=pointer]
+      - generic [ref=e1006]:
+        - generic [ref=e1007]:
+          - heading "21796843.pdf" [level=4] [ref=e1008]
+          - generic [ref=e1009]:
+            - generic [ref=e1010]: 57%
+            - generic [ref=e1011]: Chunk 6 · local-fs
+        - iframe [ref=e1012]:
+          

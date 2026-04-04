@@ -1,0 +1,80 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+        - generic "Projektové řízení PMP" [ref=e245] [cursor=pointer]:
+          - generic [ref=e97]:
+            - generic [ref=e98]: Projektové řízení PMP
+            - generic [ref=e99]: před 1 min
+          - button "✕" [ref=e100]
+        - generic "najdi mi finančního controllera" [ref=e76] [cursor=pointer]:
+          - generic [ref=e77]:
+            - generic [ref=e78]: najdi mi finančního controllera
+            - generic [ref=e79]: před 6 min
+          - button "✕" [ref=e80]
+        - generic "vypiš mi lidi, co mají zkušenost s VBA" [ref=e81] [cursor=pointer]:
+          - generic [ref=e82]:
+            - generic [ref=e83]: vypiš mi lidi, co mají zkušenost s VBA
+            - generic [ref=e84]: před 7 min
+          - button "✕" [active] [ref=e85]
+        - generic "Vyhledej mi CV lidí, co umějí španělsky" [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]:
+            - generic [ref=e88]: Vyhledej mi CV lidí, co umějí španělsky
+            - generic [ref=e89]: před 8 min
+          - button "✕" [ref=e90]
+        - generic "Vyhledej CV lidí, co umějí francouzsky" [ref=e91] [cursor=pointer]:
+          - generic [ref=e92]:
+            - generic [ref=e93]: Vyhledej CV lidí, co umějí francouzsky
+            - generic [ref=e94]: před 25 min
+          - button "✕" [ref=e95]
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e41] [cursor=pointer]
+      - generic [ref=e42]:
+        - generic [ref=e246]:
+          - generic [ref=e247]: vypiš mi lidi, co mají zkušenost s VBA
+          - generic [ref=e248]: 13:39
+        - generic [ref=e249]:
+          - paragraph [ref=e251]: Omlouvám se, ale v dostupném kontextu nejsou zmíněny žádné osoby se zkušeností s VBA. Pokud potřebujete jinou informaci, dejte mi vědět.
+          - generic [ref=e252]: 13:39
+      - generic [ref=e61]:
+        - generic [ref=e63]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [ref=e64]
+          - button "↑" [disabled] [ref=e65]
+        - paragraph [ref=e66]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e68]:
+      - generic [ref=e69]:
+        - button "Zdroje" [ref=e253] [cursor=pointer]
+        - button "Trace" [ref=e71] [cursor=pointer]
+        - button "Náklady" [ref=e72] [cursor=pointer]
+        - button "✕" [ref=e73] [cursor=pointer]
+      - paragraph [ref=e254]: Žádné zdroje v této odpovědi

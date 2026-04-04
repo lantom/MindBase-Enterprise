@@ -1,0 +1,217 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+        - generic "Projektové řízení PMP" [ref=e245] [cursor=pointer]:
+          - generic [ref=e97]:
+            - generic [ref=e98]: Projektové řízení PMP
+            - generic [ref=e99]: Právě teď
+          - button "✕" [ref=e100]
+        - generic "najdi mi finančního controllera" [ref=e76] [cursor=pointer]:
+          - generic [ref=e77]:
+            - generic [ref=e78]: najdi mi finančního controllera
+            - generic [ref=e79]: před 5 min
+          - button "✕" [ref=e80]
+        - generic "vypiš mi lidi, co mají zkušenost s VBA" [ref=e81] [cursor=pointer]:
+          - generic [ref=e82]:
+            - generic [ref=e83]: vypiš mi lidi, co mají zkušenost s VBA
+            - generic [ref=e84]: před 6 min
+          - button "✕" [ref=e85]
+        - generic "Vyhledej mi CV lidí, co umějí španělsky" [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]:
+            - generic [ref=e88]: Vyhledej mi CV lidí, co umějí španělsky
+            - generic [ref=e89]: před 7 min
+          - button "✕" [ref=e90]
+        - generic "Vyhledej CV lidí, co umějí francouzsky" [ref=e91] [cursor=pointer]:
+          - generic [ref=e92]:
+            - generic [ref=e93]: Vyhledej CV lidí, co umějí francouzsky
+            - generic [ref=e94]: před 25 min
+          - button "✕" [ref=e95]
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e41] [cursor=pointer]
+      - generic [ref=e42]:
+        - generic [ref=e101]:
+          - generic [ref=e102]: kdo má zkušenosti s projektovým řízením a certifikaci PMP
+          - generic [ref=e103]: 13:45
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - paragraph [ref=e106]: Z kontextu se zdá, že relevantní certifikaci PMP (Project Management Professional) má osoba zmíněná v dokumentu označeném číslem 89049979.pdf.
+            - generic [ref=e107]:
+              - button "📄 60489316.pdf 100%" [ref=e108] [cursor=pointer]:
+                - generic [ref=e109]: 📄
+                - generic [ref=e110]: 60489316.pdf
+                - generic [ref=e111]: 100%
+              - button "📄 35483925.pdf 96%" [ref=e112] [cursor=pointer]:
+                - generic [ref=e113]: 📄
+                - generic [ref=e114]: 35483925.pdf
+                - generic [ref=e115]: 96%
+              - button "📄 18172739.pdf 86%" [ref=e116] [cursor=pointer]:
+                - generic [ref=e117]: 📄
+                - generic [ref=e118]: 18172739.pdf
+                - generic [ref=e119]: 86%
+              - button "📄 17276884.pdf 85%" [ref=e120] [cursor=pointer]:
+                - generic [ref=e121]: 📄
+                - generic [ref=e122]: 17276884.pdf
+                - generic [ref=e123]: 85%
+              - button "📄 11065180.pdf 82%" [ref=e124] [cursor=pointer]:
+                - generic [ref=e125]: 📄
+                - generic [ref=e126]: 11065180.pdf
+                - generic [ref=e127]: 82%
+              - button "📄 13173522.pdf 75%" [ref=e128] [cursor=pointer]:
+                - generic [ref=e129]: 📄
+                - generic [ref=e130]: 13173522.pdf
+                - generic [ref=e131]: 75%
+              - button "📄 10909673.pdf 53%" [ref=e132] [cursor=pointer]:
+                - generic [ref=e133]: 📄
+                - generic [ref=e134]: 10909673.pdf
+                - generic [ref=e135]: 53%
+              - button "📄 23323001.pdf 52%" [ref=e136] [cursor=pointer]:
+                - generic [ref=e137]: 📄
+                - generic [ref=e138]: 23323001.pdf
+                - generic [ref=e139]: 52%
+              - button "📄 87867370.pdf 52%" [ref=e140] [cursor=pointer]:
+                - generic [ref=e141]: 📄
+                - generic [ref=e142]: 87867370.pdf
+                - generic [ref=e143]: 52%
+              - button "📄 27884470.pdf 51%" [ref=e144] [cursor=pointer]:
+                - generic [ref=e145]: 📄
+                - generic [ref=e146]: 27884470.pdf
+                - generic [ref=e147]: 51%
+              - button "📄 89049979.pdf 51%" [ref=e148] [cursor=pointer]:
+                - generic [ref=e149]: 📄
+                - generic [ref=e150]: 89049979.pdf
+                - generic [ref=e151]: 51%
+              - button "📄 72876163.pdf 51%" [ref=e152] [cursor=pointer]:
+                - generic [ref=e153]: 📄
+                - generic [ref=e154]: 72876163.pdf
+                - generic [ref=e155]: 51%
+              - button "📄 68781345.pdf 50%" [ref=e156] [cursor=pointer]:
+                - generic [ref=e157]: 📄
+                - generic [ref=e158]: 68781345.pdf
+                - generic [ref=e159]: 50%
+              - button "📄 89049979.pdf 50%" [ref=e160] [cursor=pointer]:
+                - generic [ref=e161]: 📄
+                - generic [ref=e162]: 89049979.pdf
+                - generic [ref=e163]: 50%
+              - button "📄 71422121.pdf 49%" [ref=e164] [cursor=pointer]:
+                - generic [ref=e165]: 📄
+                - generic [ref=e166]: 71422121.pdf
+                - generic [ref=e167]: 49%
+          - generic [ref=e168]: 13:45
+      - generic [ref=e61]:
+        - generic [ref=e63]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [ref=e64]
+          - button "↑" [disabled] [ref=e65]
+        - paragraph [ref=e66]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e68]:
+      - generic [ref=e69]:
+        - button "Zdroje (15)" [ref=e169] [cursor=pointer]
+        - button "Trace" [ref=e71] [cursor=pointer]
+        - button "Náklady" [ref=e72] [cursor=pointer]
+        - button "✕" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - generic [ref=e170]:
+          - generic [ref=e171]:
+            - heading "[Zdroj 1] 60489316.pdf" [level=5] [ref=e172]
+            - generic [ref=e173]: 100%
+          - paragraph [ref=e174]: MANAGER, ADVISORY, PERFORMANCE IMPROVEMENT Career Overview Experienced Solution Architect and System z Mainframe Technology Evangelist with over 12 years of IT industry experience focusing on large Ba
+        - generic [ref=e175]:
+          - generic [ref=e176]:
+            - heading "[Zdroj 2] 35483925.pdf" [level=5] [ref=e177]
+            - generic [ref=e178]: 96%
+          - paragraph [ref=e179]: PARTNER ACCOUNT MANAGER Executive Summary Over 6 years of customer facing management experience in managing Healthcare IT and Banking industry. Managed teams of 15 to 20 members and projects involving
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - heading "[Zdroj 3] 18172739.pdf" [level=5] [ref=e182]
+            - generic [ref=e183]: 86%
+          - paragraph [ref=e184]: PROJECT ANALYST Summary Business Analyst versed in data mapping and user acceptance testing, as well as solving complex problems in high-pressure environments. Excels at cultivating, managing and leve
+        - generic [ref=e185]:
+          - generic [ref=e186]:
+            - heading "[Zdroj 4] 17276884.pdf" [level=5] [ref=e187]
+            - generic [ref=e188]: 85%
+          - paragraph [ref=e189]: MORTGAGE BANKING EXECUTIVE ANALYST Summary Focused Operations Manager successful in contract negotiation and process improvement. Remains calm and poised even in high-pressure situations. Leverages in
+        - generic [ref=e190]:
+          - generic [ref=e191]:
+            - heading "[Zdroj 5] 11065180.pdf" [level=5] [ref=e192]
+            - generic [ref=e193]: 82%
+          - paragraph [ref=e194]: OPERATIONS MANAGER Summary Experienced client service professional accustomed to managing teams functioning in a fast-paced environment in support of multiple products across various business units. S
+        - generic [ref=e195]:
+          - generic [ref=e196]:
+            - heading "[Zdroj 6] 13173522.pdf" [level=5] [ref=e197]
+            - generic [ref=e198]: 75%
+          - paragraph [ref=e199]: VICE PRESIDENT OF MEMBERSHIP Professional Summary Talented business development professional with over 10 years of experience in different facets of Business Development, including sales, marketing, a
+        - generic [ref=e200]:
+          - generic [ref=e201]:
+            - heading "[Zdroj 7] 10909673.pdf" [level=5] [ref=e202]
+            - generic [ref=e203]: 53%
+          - paragraph [ref=e204]: VICE PRESIDENT Summary Seeking a Program/Project Management position to utilize and expand my talents, knowledge and experience. Experience Vice President 01/2011 to Current Company Name City , State
+        - generic [ref=e205]:
+          - generic [ref=e206]:
+            - heading "[Zdroj 8] 23323001.pdf" [level=5] [ref=e207]
+            - generic [ref=e208]: 52%
+          - paragraph [ref=e209]: PROJECT COORDINATOR Highlights SKILL SUMMARY I have well developed Time Management skills I work to a very high standard, with an eye for detail, goal orientated. I have excellent communicate skills I
+        - generic [ref=e210]:
+          - generic [ref=e211]:
+            - heading "[Zdroj 9] 87867370.pdf" [level=5] [ref=e212]
+            - generic [ref=e213]: 52%
+          - paragraph [ref=e214]: SENIOR COMMERCIAL BUSINESS BANKING RELATIONSHIP MANAGER, VP Professional Summary To maximize my exceptional management, retail, business banking and analytical talent, in a capacity that presents sale
+        - generic [ref=e215]:
+          - generic [ref=e216]:
+            - heading "[Zdroj 10] 27884470.pdf" [level=5] [ref=e217]
+            - generic [ref=e218]: 51%
+          - paragraph [ref=e219]: DIRECTOR, VENDOR SERVICES AND COMPLIANCE Summary Extensive experience in human resources, account management, business architecture, project implementation, and director level operations. Ability to d
+        - generic [ref=e220]:
+          - generic [ref=e221]:
+            - heading "[Zdroj 11] 89049979.pdf" [level=5] [ref=e222]
+            - generic [ref=e223]: 51%
+          - paragraph [ref=e224]: 10-Q and 8-K for compliance. Involved in officer and director stock transactions, during and after employment. Review and analyze SEC, Equity Capital Market (ECM) and acquisitions documents. Paralegal
+        - generic [ref=e225]:
+          - generic [ref=e226]:
+            - heading "[Zdroj 12] 72876163.pdf" [level=5] [ref=e227]
+            - generic [ref=e228]: 51%
+          - paragraph [ref=e229]: REGIONAL IT MANAGER Professional Summary Exceptional IT Manager talented at personnel management, vendor management and business strategy development. Technically-savvy with outstanding relationship b
+        - generic [ref=e230]:
+          - generic [ref=e231]:
+            - heading "[Zdroj 13] 68781345.pdf" [level=5] [ref=e232]
+            - generic [ref=e233]: 50%
+          - paragraph [ref=e234]: Engage outside vendors as well as other key marketing areas including Fulfillment, Information Technology, Creative Services, and Print Production. Status reporting of project work related to implemen
+        - generic [ref=e235]:
+          - generic [ref=e236]:
+            - heading "[Zdroj 14] 89049979.pdf" [level=5] [ref=e237]
+            - generic [ref=e238]: 50%
+          - paragraph [ref=e239]: of Arts in Sociology, Concentration in Criminal Law 1995 Certifications Project Management Professional ABA PMP Affiliations of the Rewards & Recognition Committee Additional Information Manage US an
+        - generic [ref=e240]:
+          - generic [ref=e241]:
+            - heading "[Zdroj 15] 71422121.pdf" [level=5] [ref=e242]
+            - generic [ref=e243]: 49%
+          - paragraph [ref=e244]: QA TEST ANALYST Profile Seeking a position as Manual Software Quality Assurance Analyst 4+ years experience as a Quality Assurance Analyst dealing with various levels of testing such as Functional, Re

@@ -1,0 +1,142 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: MindBase
+      - generic [ref=e7]: Enterprise · v5 · on-prem
+    - generic [ref=e8]:
+      - button "Nastavení" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - button "Tmavý režim" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+      - button "U" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: U
+  - generic [ref=e18]:
+    - complementary [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: Navigace
+        - link "📊 Observer" [ref=e22] [cursor=pointer]:
+          - /url: "#observer"
+          - generic [ref=e23]: 📊
+          - generic [ref=e24]: Observer
+        - link "⚙️ Protokoly" [ref=e25] [cursor=pointer]:
+          - /url: "#protocols"
+          - generic [ref=e26]: ⚙️
+          - generic [ref=e27]: Protokoly
+        - link "📋 Procesy" [ref=e28] [cursor=pointer]:
+          - /url: "#processes"
+          - generic [ref=e29]: 📋
+          - generic [ref=e30]: Procesy
+        - generic [ref=e31]: Konverzace
+        - button "+ Nová konverzace" [ref=e32] [cursor=pointer]:
+          - generic [ref=e33]: +
+          - generic [ref=e34]: Nová konverzace
+        - button "vypiš mi lidi, co mají zkušenost s VBA Právě teď" [ref=e1183] [cursor=pointer]:
+          - generic [ref=e1184]: vypiš mi lidi, co mají zkušenost s VBA
+          - generic [ref=e1185]: Právě teď
+        - button "Vyhledej mi CV lidí, co umějí španělsky před 2 min" [ref=e1186] [cursor=pointer]:
+          - generic [ref=e1092]: Vyhledej mi CV lidí, co umějí španělsky
+          - generic [ref=e1093]: před 2 min
+        - button "Vyhledej CV lidí, co umějí francouzsky před 19 min" [ref=e1187] [cursor=pointer]:
+          - generic [ref=e985]: Vyhledej CV lidí, co umějí francouzsky
+          - generic [ref=e986]: před 19 min
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: MindBase Enterprise
+        - button "💬 Obecný asistent ▾" [ref=e41] [cursor=pointer]
+      - generic [ref=e42]:
+        - generic [ref=e1207]:
+          - generic [ref=e1208]: najdi mi finančního controllera
+          - generic [ref=e1209]: 13:40
+        - generic [ref=e1210]:
+          - generic [ref=e1211]:
+            - paragraph [ref=e1212]: "Z kontextu znalostní báze máme informaci o osobě, která působí jako Corporate Controller:"
+            - list [ref=e1213]:
+              - listitem [ref=e1214]:
+                - strong [ref=e1215]: "Corporate Controller - Souhrn:"
+                - list [ref=e1216]:
+                  - listitem [ref=e1217]: Má 20 let zkušeností v oblasti účetnictví a financí.
+                  - listitem [ref=e1218]: Má zkušenosti s fúzemi a akvizicemi pro mezinárodní, veřejné a soukromé kapitálové firmy.
+                  - listitem [ref=e1219]: Pracoval ve výrobě, softwaru, facility/staffingu, hypotékách/bankách, vzdělávání a leteckém průmyslu.
+                  - listitem [ref=e1220]: Řídil účetnictví pro firmy s více strukturami (Fortune 200, veřejné, soukromé, mezinárodní, více států).
+            - paragraph [ref=e1221]: Pokud máte zájem o konkrétní informace nebo chcete zjistit více o dané osobě, specifikujte své požadavky.
+            - generic [ref=e1222]:
+              - button "📄 11637468.pdf 100%" [ref=e1223] [cursor=pointer]:
+                - generic [ref=e1224]: 📄
+                - generic [ref=e1225]: 11637468.pdf
+                - generic [ref=e1226]: 100%
+              - button "📄 14626780.pdf 93%" [ref=e1227] [cursor=pointer]:
+                - generic [ref=e1228]: 📄
+                - generic [ref=e1229]: 14626780.pdf
+                - generic [ref=e1230]: 93%
+              - button "📄 11842348.pdf 92%" [ref=e1231] [cursor=pointer]:
+                - generic [ref=e1232]: 📄
+                - generic [ref=e1233]: 11842348.pdf
+                - generic [ref=e1234]: 92%
+              - button "📄 11672279.pdf 88%" [ref=e1235] [cursor=pointer]:
+                - generic [ref=e1236]: 📄
+                - generic [ref=e1237]: 11672279.pdf
+                - generic [ref=e1238]: 88%
+              - button "📄 15856762.pdf 83%" [ref=e1239] [cursor=pointer]:
+                - generic [ref=e1240]: 📄
+                - generic [ref=e1241]: 15856762.pdf
+                - generic [ref=e1242]: 83%
+              - button "📄 17189156.pdf 77%" [ref=e1243] [cursor=pointer]:
+                - generic [ref=e1244]: 📄
+                - generic [ref=e1245]: 17189156.pdf
+                - generic [ref=e1246]: 77%
+              - button "📄 96493528.pdf 54%" [ref=e1247] [cursor=pointer]:
+                - generic [ref=e1248]: 📄
+                - generic [ref=e1249]: 96493528.pdf
+                - generic [ref=e1250]: 54%
+              - button "📄 31710562.pdf 54%" [ref=e1251] [cursor=pointer]:
+                - generic [ref=e1252]: 📄
+                - generic [ref=e1253]: 31710562.pdf
+                - generic [ref=e1254]: 54%
+              - button "📄 25780596.pdf 54%" [ref=e1255] [cursor=pointer]:
+                - generic [ref=e1256]: 📄
+                - generic [ref=e1257]: 25780596.pdf
+                - generic [ref=e1258]: 54%
+              - button "📄 31710562.pdf 54%" [ref=e1259] [cursor=pointer]:
+                - generic [ref=e1260]: 📄
+                - generic [ref=e1261]: 31710562.pdf
+                - generic [ref=e1262]: 54%
+              - button "📄 27606527.pdf 53%" [ref=e1263] [cursor=pointer]:
+                - generic [ref=e1264]: 📄
+                - generic [ref=e1265]: 27606527.pdf
+                - generic [ref=e1266]: 53%
+              - button "📄 30127072.pdf 52%" [ref=e1267] [cursor=pointer]:
+                - generic [ref=e1268]: 📄
+                - generic [ref=e1269]: 30127072.pdf
+                - generic [ref=e1270]: 52%
+              - button "📄 11262933.pdf 52%" [ref=e1271] [cursor=pointer]:
+                - generic [ref=e1272]: 📄
+                - generic [ref=e1273]: 11262933.pdf
+                - generic [ref=e1274]: 52%
+              - button "📄 13173522.pdf 51%" [ref=e1275] [cursor=pointer]:
+                - generic [ref=e1276]: 📄
+                - generic [ref=e1277]: 13173522.pdf
+                - generic [ref=e1278]: 51%
+              - button "📄 43375498.pdf 50%" [ref=e1279] [cursor=pointer]:
+                - generic [ref=e1280]: 📄
+                - generic [ref=e1281]: 43375498.pdf
+                - generic [ref=e1282]: 50%
+          - generic [ref=e1283]: 13:40
+      - generic [ref=e61]:
+        - generic [ref=e63]:
+          - textbox "Napište zprávu... (/help pro příkazy)" [ref=e64]
+          - button "↑" [disabled] [ref=e65]
+        - paragraph [ref=e66]: Enter odeslat · Shift+Enter nový řádek · /help nápověda
+    - complementary [ref=e68]:
+      - generic [ref=e69]:
+        - button "Zdroje (15)" [ref=e1284] [cursor=pointer]
+        - button "Trace" [ref=e71] [cursor=pointer]
+        - button "Náklady" [ref=e72] [cursor=pointer]
+        - button "✕" [ref=e73] [cursor=pointer]
+      - generic [ref=e1006]:
+        - generic [ref=e1007]:
+          - heading "21796843.pdf" [level=4] [ref=e1008]
+          - generic [ref=e1009]:
+            - generic [ref=e1010]: 57%
+            - generic [ref=e1011]: Chunk 6 · local-fs
+        - iframe [ref=e1012]:
+          
