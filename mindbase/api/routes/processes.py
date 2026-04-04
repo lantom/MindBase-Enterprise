@@ -15,7 +15,7 @@ class StartProcessBody(BaseModel):
 async def get_processes(status: str | None = None):
     rows = await list_processes(status)
     return [{"id": r.id, "title": r.title, "status": r.status,
-             "createdAt": r.created_at} for r in rows]
+             "startedAt": str(r.started_at) if r.started_at else None} for r in rows]
 
 
 @router.post("/processes", status_code=201)
@@ -30,7 +30,7 @@ async def get_process_detail(proc_id: str):
     if not p:
         raise HTTPException(404)
     return {"id": p.id, "title": p.title, "status": p.status,
-            "input": p.input, "createdAt": p.created_at}
+            "input": p.input, "startedAt": str(p.started_at) if p.started_at else None}
 
 
 @router.patch("/processes/{proc_id}")
