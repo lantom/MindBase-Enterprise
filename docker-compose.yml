@@ -1,38 +1,66 @@
-version: '3.9'
+version: "3.9"
 
 services:
   postgres:
     image: pgvector/pgvector:pg16
-    container_name: mindbase-postgres
     environment:
       POSTGRES_DB: mindbase
       POSTGRES_USER: mindbase
       POSTGRES_PASSWORD: mindbase
+    volumes:
+      - pgdata:/var/lib/postgresql/data
     ports:
       - "5432:5432"
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
-    healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U mindbase -d mindbase"]
-      interval: 10s
-      timeout: 5s
-      retries: 5
-    restart: unless-stopped
 
-  app:
-    build: .
-    container_name: mindbase-app
-    depends_on:
-      postgres:
-        condition: service_healthy
+  hermes:
+    build:
+      context: vendor/hermes-agent
+      dockerfile: Dockerfile
+    ports:
+      - "8642:8642"
+    volumes:
+      - hermes-data:/root/.hermes
+      - ./mindbase/skills:/root/.hermes/skills/mindbase:ro
     environment:
-      DATABASE_URL: postgresql://mindbase:mindbase@postgres:5432/mindbase
-      NODE_ENV: production
-    env_file:
-      - .env
+      HERMES_CONFIG: /root/.hermes/config.yaml
+    command: hermes gateway --platform api_server
+    depends_on:
+      - mindbase-mcp
+
+  mindbase-api:
+    build: .
     ports:
       - "3000:3000"
-    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://mindbase:mindbase@postgres:5432/mindbase
+      HERMES_API_URL: http://hermes:8642
+      HERMES_MCP_URL: http://mindbase-mcp:8643
+      API_KEY: ${API_KEY:-dev-mindbase-key}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+    depends_on:
+      - postgres
+      - hermes
+    command: python -m mindbase.main
+
+  mindbase-mcp:
+    build: .
+    ports:
+      - "8643:8643"
+    environment:
+      DATABASE_URL: postgresql://mindbase:mindbase@postgres:5432/mindbase
+    depends_on:
+      - postgres
+    command: python -c "import asyncio; from mindbase.mcp.server import start_mcp_server; asyncio.run(start_mcp_server())"
+
+  frontend:
+    build:
+      context: frontend
+      dockerfile: Dockerfile
+    ports:
+      - "5173:5173"
+    depends_on:
+      - mindbase-api
 
 volumes:
-  postgres_data:
+  pgdata:
+  hermes-data:
