@@ -1,5 +1,10 @@
+import asyncio
+import sys
 import uvicorn
 from mindbase.api.app import create_app
+
+if sys.platform == "win32":
+    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
 app = create_app()
 
