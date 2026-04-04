@@ -26,8 +26,10 @@ async def resolve_hitl(ticket_id: str, body: HitlDecision):
 @router.get("/hitl/{ticket_id}")
 async def get_hitl(ticket_id: str):
     async with get_conn() as conn:
-        cur = await conn.execute("SELECT * FROM hitl_tickets WHERE id=%s", (ticket_id,))
+        cur = await conn.execute(
+            "SELECT id, status, decision FROM hitl_tickets WHERE id=%s", (ticket_id,)
+        )
         row = await cur.fetchone()
         if not row:
             raise HTTPException(404)
-        return {"id": str(row[0]), "status": row[6], "decision": row[7]}
+        return {"id": str(row[0]), "status": row[1], "decision": row[2]}

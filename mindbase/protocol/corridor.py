@@ -45,10 +45,11 @@ class CorridorEngine:
         return bool(result.get("output"))
 
     async def _audit_log(self, process_id: str, checkpoint_key: str, action: str) -> None:
+        import json
         async with get_conn() as conn:
             await conn.execute(
                 "INSERT INTO audit_log (process_id, event, data) VALUES (%s,%s,%s::jsonb)",
-                (process_id, "checkpoint", f'{{"key":"{checkpoint_key}","action":"{action}"}}')
+                (process_id, "checkpoint", json.dumps({"key": checkpoint_key, "action": action}))
             )
 
     async def _create_hitl_ticket(self, process_id: str, checkpoint: Checkpoint) -> str:

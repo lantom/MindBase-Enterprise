@@ -34,8 +34,11 @@ async def keyword_search(query: str, limit: int = 10) -> list[SearchResult]:
     if not terms:
         return []
     async with get_conn() as conn:
-        like_clauses = " OR ".join(["LOWER(content) LIKE %s"] * len(terms))
-        params = [f"%{t}%" for t in terms] + [limit]
+        like_clauses = " OR ".join(["LOWER(content) LIKE %s ESCAPE '\\\\'" ] * len(terms))
+        # Escape LIKE metacharacters to prevent wildcard injection
+        def escape_like(s: str) -> str:
+            return s.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+        params = [f"%{escape_like(t)}%" for t in terms] + [limit]
         cur = await conn.execute(
             f"SELECT id, title, source, LEFT(content,500), 0.5 FROM documents WHERE {like_clauses} LIMIT %s",
             params
