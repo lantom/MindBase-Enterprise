@@ -1,0 +1,39 @@
+global:
+  imageTag: "latest"
+
+api:
+  image: mindbase-enterprise-api
+  replicas: 2
+  port: 3000
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      cpu: 500m
+      memory: 512Mi
+
+mcp:
+  image: mindbase-enterprise-api
+  replicas: 1
+  port: 8643
+
+hermes:
+  image: mindbase-enterprise-hermes
+  replicas: 1
+  port: 8642
+  persistence:
+    size: 5Gi
+
+postgres:
+  external: true
+  host: ""
+  port: 5432
+  database: mindbase
+  user: mindbase
+  passwordSecret: mindbase-db-secret
+
+config:
+  apiKey: ""
+  llmApiKey: ""
+  telegramToken: ""

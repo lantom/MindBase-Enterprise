@@ -1,0 +1,6 @@
+apiVersion: v2
+name: mindbase-enterprise
+description: MindBase Enterprise v5 — AI Operating Platform
+type: application
+version: 5.0.0
+appVersion: "5.0.0"
