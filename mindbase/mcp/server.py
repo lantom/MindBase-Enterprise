@@ -42,6 +42,6 @@ async def process_start(protocol_id: str, title: str) -> dict:
     return await proto_tools.tool_process_start(protocol_id, title)
 
 
-async def start_mcp_server(port: int = 8643):
-    await init_pool()
-    mcp.run(transport="streamable-http", port=port)
+def get_mcp_app():
+    """Vrátí ASGI app pro mount do FastAPI na /mcp."""
+    return mcp.http_app(transport="streamable-http", path="/")
