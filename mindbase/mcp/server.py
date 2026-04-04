@@ -1,7 +1,6 @@
 import fastmcp
 from mindbase.mcp.tools import rag
 from mindbase.mcp.tools import protocols as proto_tools
-from mindbase.db.connection import init_pool
 
 mcp = fastmcp.FastMCP("mindbase")
 
