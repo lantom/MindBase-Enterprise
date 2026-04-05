@@ -1,6 +1,9 @@
 import pytest
 from mindbase.mcp.server import get_mcp_app
 from mindbase.config import get_settings
+from mindbase.hermes.config import generate_hermes_config
+from unittest.mock import patch
+from mindbase.hermes.config import generate_hermes_config
 
 def test_get_mcp_app_returns_asgi():
     """get_mcp_app() musí vrátit ASGI-kompatibilní objekt."""
@@ -24,9 +27,6 @@ def test_mcp_endpoint_mounted():
     # 4xx je OK (chybí body), 5xx nebo 404 = mount chybí
     resp = client.post("/mcp", json={})
     assert resp.status_code != 404, "MCP není namountovaný"
-
-from unittest.mock import patch
-from mindbase.hermes.config import generate_hermes_config
 
 def test_hermes_config_always_includes_mcp():
     """Hermes config musí vždy obsahovat MCP sekci (bez HTTP probe)."""

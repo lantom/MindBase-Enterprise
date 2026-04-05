@@ -43,5 +43,5 @@ def write_hermes_config(path: str = None) -> str:
     cfg = generate_hermes_config()
     target = pathlib.Path(path or os.path.expanduser("~/.hermes/config.yaml"))
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(yaml.dump(cfg, default_flow_style=False))
+    target.write_text(yaml.dump(cfg, default_flow_style=False), encoding="utf-8")
     return str(target)
