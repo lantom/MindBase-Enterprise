@@ -9,9 +9,14 @@ from mindbase.config import get_settings
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     await init_pool()
+    # Regenerate Hermes config at startup so MCP URL is always current
+    try:
+        from mindbase.hermes.config import write_hermes_config
+        write_hermes_config()
+    except Exception:
+        pass  # Non-fatal: Hermes config regeneration failure shouldn't crash API
     yield
     await close_pool()
-    # Close hermes client if initialized
     from mindbase.hermes.client import _hermes
     if _hermes is not None:
         await _hermes.close()
@@ -33,11 +38,17 @@ def create_app() -> FastAPI:
         return {"status": "ok", "version": "5.0.0"}
 
     from mindbase.api.routes import (
-        conversations, documents, chat, protocols, processes, hitl, observer, agents
+        conversations, documents, chat, protocols, processes, hitl, observer, agents,
+        llm_proxy,
     )
     for router in [conversations.router, documents.router, chat.router,
                    protocols.router, processes.router, hitl.router,
                    observer.router, agents.router]:
         app.include_router(router, prefix="/api/v1")
+    app.include_router(llm_proxy.router, prefix="/internal/llm")
+
+    # Mount MCP server — RAG a process tools pro Hermes
+    from mindbase.mcp.server import get_mcp_app
+    app.mount("/mcp", get_mcp_app())
 
     return app

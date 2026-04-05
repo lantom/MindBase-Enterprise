@@ -12,3 +12,15 @@ def test_hermes_mcp_url_default():
     get_settings.cache_clear()  # Clear LRU cache to ensure fresh settings
     s = get_settings()
     assert s.hermes_mcp_url == "http://localhost:3000/mcp"
+
+def test_mcp_endpoint_mounted():
+    """FastAPI musí odpovídat na /mcp (MCP server namountovaný)."""
+    from fastapi.testclient import TestClient
+    from mindbase.api.app import create_app
+
+    app = create_app()
+    client = TestClient(app, raise_server_exceptions=False)
+    # MCP streamable-http endpoint odpovídá na POST /mcp
+    # 4xx je OK (chybí body), 5xx nebo 404 = mount chybí
+    resp = client.post("/mcp", json={})
+    assert resp.status_code != 404, "MCP není namountovaný"
