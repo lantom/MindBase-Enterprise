@@ -11,7 +11,7 @@ def generate_hermes_config() -> dict:
     model_cfg: dict = {
         "api_key": s.llm_api_key,
         "model": s.llm_model,
-        "base_url": "http://localhost:3000/internal/llm",
+        "base_url": "http://127.0.0.1:3000/internal/llm",
     }
     cfg: dict = {
         "model": model_cfg,

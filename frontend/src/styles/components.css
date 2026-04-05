@@ -167,6 +167,29 @@
 
 @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
 
+.message-bubble.thinking {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 12px 16px;
+  min-height: 40px;
+}
+
+.thinking-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--sf-accent);
+  animation: thinking-bounce 1.2s ease-in-out infinite;
+}
+.thinking-dot:nth-child(2) { animation-delay: 0.2s; }
+.thinking-dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes thinking-bounce {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30% { transform: translateY(-5px); opacity: 1; }
+}
+
 .message-meta {
   font-size: 11px;
   color: var(--sf-text-3);
@@ -283,7 +306,76 @@
 .composer-send:hover:not(:disabled) { background: var(--sf-brand-hover); }
 .composer-send:disabled { background: var(--sf-text-3); cursor: not-allowed; }
 
-.composer-hint { font-size: 11px; color: var(--sf-text-3); margin-top: 6px; text-align: center; }
+/* Icon buttons (attach, mic) */
+.composer-icon-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--sf-radius);
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+  color: var(--sf-text-3);
+  transition: color 0.15s, background 0.15s;
+  padding: 0;
+}
+.composer-icon-btn:hover:not(:disabled) {
+  color: var(--sf-accent);
+  background: var(--sf-accent-bg);
+}
+.composer-icon-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.composer-mic-active {
+  color: var(--sf-danger) !important;
+  background: var(--sf-danger-bg) !important;
+  animation: mic-pulse 1s ease-in-out infinite;
+}
+@keyframes mic-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+/* Attachment preview */
+.composer-attachments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.attachment-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 8px;
+  background: var(--sf-accent-bg);
+  border: 1px solid var(--sf-border);
+  border-radius: 20px;
+  font-size: 12px;
+  color: var(--sf-accent-text);
+  max-width: 260px;
+}
+.attachment-icon { font-size: 14px; flex-shrink: 0; }
+.attachment-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 180px;
+}
+.attachment-remove {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 11px;
+  color: var(--sf-text-3);
+  padding: 0;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.attachment-remove:hover { color: var(--sf-danger); }
 
 /* HITL card */
 .hitl-card {

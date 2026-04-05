@@ -74,12 +74,27 @@ export default function App() {
 Enter — odeslat zprávu
 Shift+Enter — nový řádek`
 
-  const handleSend = async (msg: string) => {
+  const handleSend = async (msg: string, file?: File) => {
     if (msg === '/help') {
       chat.addLocalMessage(HELP_TEXT)
       return
     }
     if (msg === '/clear') { chat.clearChat(); return }
+
+    if (file) {
+      // For text-based files include content inline; for others upload to RAG first
+      const textTypes = ['text/', 'application/json', 'text/csv', 'text/markdown']
+      if (textTypes.some(t => file.type.startsWith(t)) || file.name.match(/\.(txt|md|json|csv)$/i)) {
+        const content = await file.text()
+        const combined = `[Příloha: ${file.name}]\n${content.slice(0, 8000)}\n\n${msg}`
+        await chat.sendMessage(combined)
+      } else {
+        await chat.handleUpload(file)
+        await chat.sendMessage(msg)
+      }
+      return
+    }
+
     await chat.sendMessage(msg)
   }
 
@@ -108,6 +123,7 @@ Shift+Enter — nový řádek`
           <ChatArea
             messages={chat.messages}
             streamingContent={chat.streamingContent}
+            isStreaming={chat.isStreaming}
             pendingHitl={chat.pendingHitl}
             workflowSteps={chat.workflowSteps}
             workflowCurrent={chat.workflowCurrent}

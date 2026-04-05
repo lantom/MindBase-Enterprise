@@ -7,6 +7,7 @@ import ProgressStrip from '../workflow/ProgressStrip.tsx'
 interface ChatAreaProps {
   messages: ChatMessage[]
   streamingContent: string
+  isStreaming: boolean
   pendingHitl: HitlTicket | null
   workflowSteps: WorkflowStep[]
   workflowCurrent: number
@@ -39,7 +40,7 @@ function WelcomeScreen() {
 }
 
 export default function ChatArea({
-  messages, streamingContent, pendingHitl,
+  messages, streamingContent, isStreaming, pendingHitl,
   workflowSteps, workflowCurrent, onHitlDecision, onSourceClick,
 }: ChatAreaProps) {
   const bottomRef = useRef<HTMLDivElement>(null)
@@ -48,7 +49,7 @@ export default function ChatArea({
     bottomRef.current?.scrollIntoView({ behavior: 'smooth' })
   }, [messages, streamingContent])
 
-  const showWelcome = messages.length === 0 && !streamingContent
+  const showWelcome = messages.length === 0 && !streamingContent && !isStreaming
 
   return (
     <div className="chat-messages">
@@ -64,6 +65,16 @@ export default function ChatArea({
 
           {pendingHitl && (
             <HitlCard ticket={pendingHitl} onDecision={onHitlDecision} />
+          )}
+
+          {isStreaming && !streamingContent && (
+            <div className="message-row assistant">
+              <div className="message-bubble thinking">
+                <span className="thinking-dot" />
+                <span className="thinking-dot" />
+                <span className="thinking-dot" />
+              </div>
+            </div>
           )}
 
           {streamingContent && (

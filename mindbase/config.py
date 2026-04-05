@@ -7,8 +7,8 @@ class Settings(BaseSettings):
 
     database_url: str = "postgresql://mindbase:mindbase@localhost:5432/mindbase"
     api_key: str = "dev-mindbase-key"
-    hermes_api_url: str = "http://localhost:8642"
-    hermes_mcp_url: str = "http://localhost:3000/mcp"
+    hermes_api_url: str = "http://127.0.0.1:8642"
+    hermes_mcp_url: str = "http://127.0.0.1:3000/mcp"
     llm_provider: str = "anthropic"
     llm_model: str = "claude-opus-4-6"
     llm_api_key: str = ""
