@@ -8,28 +8,35 @@ SKILLS_DIR = pathlib.Path(__file__).parent.parent / "skills"
 
 def generate_hermes_config() -> dict:
     s = get_settings()
-    return {
-        "model": {"provider": "openai_compatible",
-                  "base_url": "http://localhost:3000/internal/llm",
-                  "api_key": s.api_key,
-                  "model": s.llm_model},
+    model_cfg: dict = {
+        "api_key": s.llm_api_key,
+        "model": s.llm_model,
+        "base_url": "http://localhost:3000/internal/llm",
+    }
+    cfg: dict = {
+        "model": model_cfg,
+        "memory": {
+            "sources": [
+                {
+                    "type": "mcp",
+                    "server": "mindbase",
+                    "tool": "rag_search",
+                    "name": "Organization Knowledge",
+                },
+                {"type": "native"},
+            ]
+        },
         "mcp_servers": {
             "mindbase": {
                 "url": s.hermes_mcp_url,
                 "transport": "streamable-http",
             }
         },
-        "memory": {
-            "sources": [
-                {"type": "mcp", "server": "mindbase",
-                 "tool": "rag_search", "name": "Organization Knowledge"},
-                {"type": "native"},
-            ]
-        },
         "skills_dirs": [str(SKILLS_DIR)],
         "gateway": {"platform": "api_server", "port": 8642},
         "log_level": s.log_level,
     }
+    return cfg
 
 
 def write_hermes_config(path: str = None) -> str:
