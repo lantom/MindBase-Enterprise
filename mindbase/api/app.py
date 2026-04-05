@@ -1,3 +1,4 @@
+import logging
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -13,8 +14,8 @@ async def lifespan(app: FastAPI):
     try:
         from mindbase.hermes.config import write_hermes_config
         write_hermes_config()
-    except Exception:
-        pass  # Non-fatal: Hermes config regeneration failure shouldn't crash API
+    except Exception as e:
+        logging.getLogger(__name__).warning("Hermes config regeneration failed: %s", e)
     yield
     await close_pool()
     from mindbase.hermes.client import _hermes
